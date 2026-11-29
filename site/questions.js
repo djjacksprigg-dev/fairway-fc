@@ -5,12 +5,11 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-11-28';
+const QUESTIONS_UPDATED='2026-11-29';
 const WHATS_NEW=[
-  'Thomas Frank’s move to Crystal Palace is in a new question on the clubs he has managed',
-  'New question on the old Second Division champions from 1946/47 to 1969/70',
-  'New question on the winners of the Confederations Cup and King Fahd Cup',
-  'Fresh putting questions on Frank’s Brentford promotion, Spurs’ push-and-run side and Liverpool under Shankly'
+  'Palmeiras’ Copa Libertadores win over Estudiantes in Montevideo is now in the putting questions',
+  'New question on the clubs that won the FA Cup from outside the top flight',
+  'New questions on Premier League five-goal hauls and early Scottish Cup winners'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1033,4 +1032,22 @@ PUTTS.push(
  {d:3,q:'Which country won the first King Fahd Cup in 1992, the forerunner of the Confederations Cup?',a:'Argentina',w:['Saudi Arabia','USA','Ivory Coast']},
  {d:2,q:'Which club won the Second Division title in 1961/62 under Bill Shankly?',a:'Liverpool',w:['Leyton Orient','Sunderland','Everton']},
  {d:3,q:'Which club won the Second Division in 1949/50 and the First Division title the very next season?',a:'Tottenham Hotspur',w:['Portsmouth','Wolverhampton Wanderers','Manchester United']}
+);
+
+// ---- Refresh 2026-11-29 ----
+BANK.push(
+ {id:'fa-cup-lower',cat:'FA Cup',q:'Name a club that won the FA Cup while playing outside the top flight, between 1900 and 2025.',
+  a:['West Ham United|4|west ham,hammers','Sunderland|3','Southampton|3|saints','Tottenham Hotspur|2|spurs,tottenham','Wolverhampton Wanderers|2|wolves','West Bromwich Albion|2|west brom,wba','Barnsley|1']},
+ {id:'pl-five',cat:'Premier League',p:1,q:'Name a player who scored five goals in a single Premier League match (up to the end of 2024/25).',
+  a:['Sergio Agüero|4|aguero,kun aguero','Alan Shearer|3|shearer','Andy Cole|3|andrew cole,cole','Jermain Defoe|3|defoe','Dimitar Berbatov|2|berbatov']},
+ {id:'scot-cup-1900-14',cat:'Scotland',q:'Name a club that won the Scottish Cup between 1900 and 1914.',
+  a:['Celtic|4','Rangers|3','Hearts|3|heart of midlothian','Hibernian|2|hibs','Dundee|2','Falkirk|1|bairns','Third Lanark|1']}
+);
+PUTTS.push(
+ {d:2,q:'Which club won the 2026 Copa Libertadores, beating Estudiantes in the final in Montevideo?',a:'Palmeiras',w:['Flamengo','Boca Juniors','River Plate']},
+ {d:3,q:'Who scored the winning goal in the 2026 Copa Libertadores final?',a:'Ramón Sosa',w:['Jhon Arias','Vitor Roque','Raphael Veiga']},
+ {d:2,q:'Which Portuguese coach led Palmeiras to Copa Libertadores titles in 2020, 2021 and 2026?',a:'Abel Ferreira',w:['Jorge Jesus','Vítor Pereira','Leonardo Jardim']},
+ {d:3,q:'In which city was the 2026 Copa Libertadores final played?',a:'Montevideo',w:['Buenos Aires','Lima','Asunción']},
+ {d:2,q:'Which Second Division club beat Arsenal in the 1980 FA Cup final?',a:'West Ham United',w:['Queens Park Rangers','Fulham','Leicester City']},
+ {d:2,q:'Andy Cole scored five times in Manchester United’s 9–0 Premier League win over which club in 1995?',a:'Ipswich Town',w:['Southampton','Coventry City','Wimbledon']}
 );
