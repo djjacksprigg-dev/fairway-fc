@@ -5,11 +5,11 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-11-29';
+const QUESTIONS_UPDATED='2026-11-30';
 const WHATS_NEW=[
-  'Palmeiras’ Copa Libertadores win over Estudiantes in Montevideo is now in the putting questions',
-  'New question on the clubs that won the FA Cup from outside the top flight',
-  'New questions on Premier League five-goal hauls and early Scottish Cup winners'
+  'Gary Lineker’s and Ian Rush’s playing careers are now in the career questions',
+  'New question on the World Cup semi-finalists of 1990 and 1994',
+  'New putting questions on Italia 90, USA 94 and Liverpool’s record goalscorer'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1050,4 +1050,22 @@ PUTTS.push(
  {d:3,q:'In which city was the 2026 Copa Libertadores final played?',a:'Montevideo',w:['Buenos Aires','Lima','Asunción']},
  {d:2,q:'Which Second Division club beat Arsenal in the 1980 FA Cup final?',a:'West Ham United',w:['Queens Park Rangers','Fulham','Leicester City']},
  {d:2,q:'Andy Cole scored five times in Manchester United’s 9–0 Premier League win over which club in 1995?',a:'Ipswich Town',w:['Southampton','Coventry City','Wimbledon']}
+);
+
+// ---- Refresh 2026-11-30 ----
+BANK.push(
+ {id:'lineker',cat:'Career path',q:'Name a club Gary Lineker played for.',
+  a:['Leicester City|4|leicester','Tottenham Hotspur|3|spurs,tottenham','Barcelona|3|barca','Everton|2','Nagoya Grampus Eight|1|nagoya grampus,nagoya,grampus']},
+ {id:'rush',cat:'Career path',q:'Name a club Ian Rush played for (loans count).',
+  a:['Liverpool|4','Juventus|3|juve','Leeds United|2|leeds','Newcastle United|2|newcastle,toon','Chester City|2|chester','Wrexham|1','Sheffield United|1|sheff utd,blades','Sydney Olympic|1']},
+ {id:'wc90-94-semis',cat:'World Cup',q:'Name a country that reached a men’s World Cup semi-final in 1990 or 1994.',
+  a:['West Germany|4|germany','Argentina|4','Italy|4','England|4','Brazil|3','Sweden|2','Bulgaria|1']}
+);
+PUTTS.push(
+ {d:1,q:'Which country won the 1994 World Cup, held in the USA?',a:'Brazil',w:['Italy','Germany','Argentina']},
+ {d:2,q:'Which club did Gary Lineker join from Everton in 1986?',a:'Barcelona',w:['Real Madrid','Juventus','Tottenham Hotspur']},
+ {d:2,q:'Which Italian club did Ian Rush join from Liverpool in 1987?',a:'Juventus',w:['AC Milan','Inter Milan','Napoli']},
+ {d:2,q:'Who is Liverpool’s all-time record goalscorer, with 346 goals?',a:'Ian Rush',w:['Roger Hunt','Kenny Dalglish','Mohamed Salah']},
+ {d:2,q:'Which country did England beat 3–2 after extra time in the 1990 World Cup quarter-finals?',a:'Cameroon',w:['Belgium','Republic of Ireland','Egypt']},
+ {d:3,q:'Which country did Sweden beat 4–0 in the third-place play-off at the 1994 World Cup?',a:'Bulgaria',w:['Italy','Romania','Netherlands']}
 );
