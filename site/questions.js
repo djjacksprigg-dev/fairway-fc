@@ -5,11 +5,11 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-11-30';
+const QUESTIONS_UPDATED='2026-12-01';
 const WHATS_NEW=[
-  'Gary Lineker’s and Ian Rush’s playing careers are now in the career questions',
-  'New question on the World Cup semi-finalists of 1990 and 1994',
-  'New putting questions on Italia 90, USA 94 and Liverpool’s record goalscorer'
+  'Ian Wright’s and Robbie Fowler’s playing careers are now in the career questions',
+  'New question on the semi-finalists at the 1998 World Cup',
+  'New putting questions on France 98, Wright and Fowler'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1068,4 +1068,22 @@ PUTTS.push(
  {d:2,q:'Who is Liverpool’s all-time record goalscorer, with 346 goals?',a:'Ian Rush',w:['Roger Hunt','Kenny Dalglish','Mohamed Salah']},
  {d:2,q:'Which country did England beat 3–2 after extra time in the 1990 World Cup quarter-finals?',a:'Cameroon',w:['Belgium','Republic of Ireland','Egypt']},
  {d:3,q:'Which country did Sweden beat 4–0 in the third-place play-off at the 1994 World Cup?',a:'Bulgaria',w:['Italy','Romania','Netherlands']}
+);
+
+// ---- Refresh 2026-12-01 ----
+BANK.push(
+ {id:'ian-wright',cat:'Career path',q:'Name a club Ian Wright played for in the English or Scottish leagues (loans count).',
+  a:['Arsenal|4|gunners','Crystal Palace|3|palace','West Ham United|2|west ham,hammers','Celtic|2','Nottingham Forest|1|forest,nottm forest','Burnley|1']},
+ {id:'fowler',cat:'Career path',q:'Name a club Robbie Fowler played for.',
+  a:['Liverpool|4','Leeds United|3|leeds','Manchester City|3|man city','Blackburn Rovers|2|blackburn','Cardiff City|2|cardiff','Perth Glory|1|perth','North Queensland Fury|1|north queensland','Muangthong United|1|muangthong']},
+ {id:'wc98-semis',cat:'World Cup',q:'Name one of the four semi-finalists at the 1998 World Cup.',
+  a:['France|4','Brazil|4','Croatia|2','Netherlands|2|holland']}
+);
+PUTTS.push(
+ {d:1,q:'Which country won the 1998 World Cup on home soil?',a:'France',w:['Brazil','Croatia','Italy']},
+ {d:2,q:'Who won the Golden Boot at the 1998 World Cup?',a:'Davor Šuker',w:['Ronaldo','Gabriel Batistuta','Christian Vieri']},
+ {d:2,q:'Which club did Ian Wright join Arsenal from in 1991?',a:'Crystal Palace',w:['West Ham United','Millwall','Charlton Athletic']},
+ {d:2,q:'Which club did Robbie Fowler join from Liverpool in 2001?',a:'Leeds United',w:['Manchester City','Blackburn Rovers','Cardiff City']},
+ {d:3,q:'Which country beat the Netherlands in the third-place play-off at the 1998 World Cup?',a:'Croatia',w:['Brazil','Italy','Germany']},
+ {d:3,q:'Which defender scored both of France’s goals in their 1998 World Cup semi-final against Croatia?',a:'Lilian Thuram',w:['Laurent Blanc','Marcel Desailly','Bixente Lizarazu']}
 );
