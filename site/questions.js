@@ -5,11 +5,12 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-01';
+const QUESTIONS_UPDATED='2026-12-02';
 const WHATS_NEW=[
-  'Ian Wright’s and Robbie Fowler’s playing careers are now in the career questions',
-  'New question on the semi-finalists at the 1998 World Cup',
-  'New putting questions on France 98, Wright and Fowler'
+  'Paul Gascoigne’s and Eric Cantona’s playing careers are now in the career questions',
+  'Brian Clough’s managerial career joins the Dugout questions',
+  'New question on the Euros semi-finalists from 2000 to 2012',
+  'New putting questions on Gazza, Cantona, Clough and Euro 2000'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1086,4 +1087,24 @@ PUTTS.push(
  {d:2,q:'Which club did Robbie Fowler join from Liverpool in 2001?',a:'Leeds United',w:['Manchester City','Blackburn Rovers','Cardiff City']},
  {d:3,q:'Which country beat the Netherlands in the third-place play-off at the 1998 World Cup?',a:'Croatia',w:['Brazil','Italy','Germany']},
  {d:3,q:'Which defender scored both of France’s goals in their 1998 World Cup semi-final against Croatia?',a:'Lilian Thuram',w:['Laurent Blanc','Marcel Desailly','Bixente Lizarazu']}
+);
+
+// ---- Refresh 2026-12-02 ----
+BANK.push(
+ {id:'gazza',cat:'Career path',q:'Name a club Paul Gascoigne played for.',
+  a:['Tottenham Hotspur|4|spurs,tottenham','Newcastle United|4|newcastle,toon','Rangers|3','Lazio|3','Middlesbrough|2|boro','Everton|2','Burnley|1','Gansu Tianma|1|gansu','Boston United|1|boston']},
+ {id:'cantona',cat:'Career path',q:'Name a club Eric Cantona played for (loans count).',
+  a:['Manchester United|4|man utd,man united','Leeds United|3|leeds','Marseille|3|om,olympique marseille','Auxerre|2','Montpellier|2','Bordeaux|2','Nîmes|1|nimes,nimes olympique','Martigues|1']},
+ {id:'clough-m',cat:'Dugout',q:'Name a club Brian Clough managed.',
+  a:['Nottingham Forest|4|forest,nottm forest','Derby County|3|derby','Leeds United|3|leeds','Brighton & Hove Albion|2|brighton','Hartlepools United|1|hartlepool,hartlepool united,hartlepools']},
+ {id:'euro-semis-00-12',cat:'Euros',q:'Name a country that reached a men’s Euros semi-final between 2000 and 2012.',
+  a:['Spain|4','Germany|4','Portugal|4','Italy|4','France|3','Netherlands|3|holland','Greece|2','Czech Republic|2|czechia','Turkey|1|turkiye','Russia|1']}
+);
+PUTTS.push(
+ {d:1,q:'Which club did Eric Cantona join from Leeds United in 1992?',a:'Manchester United',w:['Liverpool','Arsenal','Sheffield Wednesday']},
+ {d:2,q:'Which Italian club did Paul Gascoigne join from Tottenham in 1992?',a:'Lazio',w:['Roma','Juventus','Napoli']},
+ {d:2,q:'Against which country did Paul Gascoigne score his famous Euro 96 goal at Wembley?',a:'Scotland',w:['Netherlands','Switzerland','Spain']},
+ {d:2,q:'Which club did Brian Clough manage for just 44 days in 1974?',a:'Leeds United',w:['Brighton & Hove Albion','Derby County','Hartlepools United']},
+ {d:3,q:'Which country beat the co-hosts the Netherlands on penalties in the Euro 2000 semi-final?',a:'Italy',w:['France','Portugal','Spain']},
+ {d:3,q:'Which French club did Eric Cantona leave to join Leeds United in 1992?',a:'Nîmes',w:['Marseille','Montpellier','Auxerre']}
 );
