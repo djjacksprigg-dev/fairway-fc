@@ -5,12 +5,12 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-02';
+const QUESTIONS_UPDATED='2026-12-03';
 const WHATS_NEW=[
-  'Paul Gascoigne’s and Eric Cantona’s playing careers are now in the career questions',
-  'Brian Clough’s managerial career joins the Dugout questions',
-  'New question on the Euros semi-finalists from 2000 to 2012',
-  'New putting questions on Gazza, Cantona, Clough and Euro 2000'
+  'Dennis Bergkamp’s playing career is now in the career questions',
+  'Martin O’Neill’s managerial career joins the Dugout questions',
+  'New question on the European Under-21 Championship winners since 2000',
+  'New putting questions on Bergkamp, O’Neill and England’s Under-21 triumphs'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1107,4 +1107,22 @@ PUTTS.push(
  {d:2,q:'Which club did Brian Clough manage for just 44 days in 1974?',a:'Leeds United',w:['Brighton & Hove Albion','Derby County','Hartlepools United']},
  {d:3,q:'Which country beat the co-hosts the Netherlands on penalties in the Euro 2000 semi-final?',a:'Italy',w:['France','Portugal','Spain']},
  {d:3,q:'Which French club did Eric Cantona leave to join Leeds United in 1992?',a:'Nîmes',w:['Marseille','Montpellier','Auxerre']}
+);
+
+// ---- Refresh 2026-12-03 ----
+BANK.push(
+ {id:'bergkamp',cat:'Career path',q:'Name a club Dennis Bergkamp played for.',
+  a:['Arsenal|4|gunners','Ajax|3','Inter Milan|2|inter,internazionale']},
+ {id:'oneill-m',cat:'Dugout',q:'Name a club or country Martin O’Neill has managed (up to 2025).',
+  a:['Celtic|4','Aston Villa|3|villa','Leicester City|3|leicester','Sunderland|3','Republic of Ireland|3|ireland,eire','Nottingham Forest|2|forest,nottm forest','Norwich City|2|norwich','Wycombe Wanderers|2|wycombe','Grantham Town|1|grantham','Shepshed Charterhouse|1|shepshed']},
+ {id:'u21-euro',cat:'Euros',q:'Name a country that won the men’s European Under-21 Championship between 2000 and 2025.',
+  a:['England|4','Germany|3','Spain|3','Italy|2','Netherlands|2|holland','Sweden|1','Czech Republic|1|czechia']}
+);
+PUTTS.push(
+ {d:1,q:'Which Arsenal forward was nicknamed the “Non-Flying Dutchman” because of his fear of flying?',a:'Dennis Bergkamp',w:['Marc Overmars','Robin van Persie','Glenn Helder']},
+ {d:2,q:'Which club did Dennis Bergkamp join Arsenal from in 1995?',a:'Inter Milan',w:['Ajax','Juventus','AC Milan']},
+ {d:3,q:'At which World Cup did Dennis Bergkamp score his famous last-minute winner against Argentina?',a:'1998',w:['1994','1990','2002']},
+ {d:2,q:'Martin O’Neill led which club to League Cup wins in 1997 and 2000?',a:'Leicester City',w:['Aston Villa','Norwich City','Celtic']},
+ {d:3,q:'Which club did Martin O’Neill take into the Football League for the first time in 1993?',a:'Wycombe Wanderers',w:['Barnet','Kidderminster Harriers','Stevenage']},
+ {d:2,q:'Which country beat Germany after extra time in the 2025 European Under-21 Championship final?',a:'England',w:['Spain','Netherlands','France']}
 );
