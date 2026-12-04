@@ -5,12 +5,12 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-03';
+const QUESTIONS_UPDATED='2026-12-04';
 const WHATS_NEW=[
-  'Dennis Bergkamp’s playing career is now in the career questions',
-  'Martin O’Neill’s managerial career joins the Dugout questions',
-  'New question on the European Under-21 Championship winners since 2000',
-  'New putting questions on Bergkamp, O’Neill and England’s Under-21 triumphs'
+  'Teddy Sheringham’s playing career is now in the career questions',
+  'Sir Bobby Robson’s managerial career joins the Dugout questions',
+  'New question on the winners of the Women’s Champions League',
+  'New putting questions on Sheringham, Robson and the women’s European game'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1125,4 +1125,22 @@ PUTTS.push(
  {d:2,q:'Martin O’Neill led which club to League Cup wins in 1997 and 2000?',a:'Leicester City',w:['Aston Villa','Norwich City','Celtic']},
  {d:3,q:'Which club did Martin O’Neill take into the Football League for the first time in 1993?',a:'Wycombe Wanderers',w:['Barnet','Kidderminster Harriers','Stevenage']},
  {d:2,q:'Which country beat Germany after extra time in the 2025 European Under-21 Championship final?',a:'England',w:['Spain','Netherlands','France']}
+);
+
+// ---- Refresh 2026-12-04 ----
+BANK.push(
+ {id:'sheringham',cat:'Career path',q:'Name a club Teddy Sheringham played for between 1984 and 2008 (loans count).',
+  a:['Tottenham Hotspur|4|spurs,tottenham','Manchester United|4|man utd,man united','West Ham United|3|west ham,hammers','Millwall|3','Nottingham Forest|2|forest,nottm forest','Portsmouth|2|pompey','Colchester United|1|colchester','Aldershot|1','Djurgården|1|djurgarden,djurgardens if']},
+ {id:'robson-m',cat:'Dugout',q:'Name a club or country Sir Bobby Robson managed.',
+  a:['England|4','Newcastle United|4|newcastle,toon','Ipswich Town|3|ipswich','Barcelona|3|barca','PSV Eindhoven|2|psv','Porto|2|fc porto','Sporting CP|2|sporting,sporting lisbon','Fulham|2','Vancouver Royals|1|vancouver,vancouver royal canadians']},
+ {id:'uwcl',cat:'Women’s game',q:'Name a club that won the UEFA Women’s Cup or Women’s Champions League between 2002 and 2026.',
+  a:['Lyon|4|olympique lyonnais,ol,ol lyonnes','Barcelona|4|barca','Arsenal|3','Wolfsburg|2|vfl wolfsburg','Eintracht Frankfurt|2|frankfurt,ffc frankfurt,1 ffc frankfurt','Turbine Potsdam|1|potsdam','Umeå IK|1|umea,umea ik','Duisburg|1|fcr duisburg']}
+);
+PUTTS.push(
+ {d:1,q:'Which club did Teddy Sheringham join from Tottenham in 1997?',a:'Manchester United',w:['Arsenal','Liverpool','West Ham United']},
+ {d:2,q:'Sheringham equalised in the 1999 Champions League final; who scored Manchester United’s winner?',a:'Ole Gunnar Solskjær',w:['Dwight Yorke','Andy Cole','Ryan Giggs']},
+ {d:2,q:'In which year did Bobby Robson lead England to a World Cup semi-final?',a:'1990',w:['1986','1982','1998']},
+ {d:3,q:'Which Dutch club did Bobby Robson manage after leaving the England job in 1990?',a:'PSV Eindhoven',w:['Ajax','Feyenoord','Twente']},
+ {d:2,q:'Which club beat Barcelona in the 2025 Women’s Champions League final?',a:'Arsenal',w:['Chelsea','Lyon','Wolfsburg']},
+ {d:3,q:'Which French club had won the Women’s Champions League a record eight times by 2025?',a:'Lyon',w:['Paris Saint-Germain','Montpellier','Juvisy']}
 );
