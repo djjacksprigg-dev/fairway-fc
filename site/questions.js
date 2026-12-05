@@ -5,12 +5,11 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-04';
+const QUESTIONS_UPDATED='2026-12-05';
 const WHATS_NEW=[
-  'Teddy Sheringham’s playing career is now in the career questions',
-  'Sir Bobby Robson’s managerial career joins the Dugout questions',
-  'New question on the winners of the Women’s Champions League',
-  'New putting questions on Sheringham, Robson and the women’s European game'
+  'Patrick Vieira and Gianfranco Zola’s playing careers are now in the career questions',
+  'Mark Hughes’s managerial career joins the Dugout questions',
+  'New putting questions on Vieira, Zola and Hughes'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1143,4 +1142,20 @@ PUTTS.push(
  {d:3,q:'Which Dutch club did Bobby Robson manage after leaving the England job in 1990?',a:'PSV Eindhoven',w:['Ajax','Feyenoord','Twente']},
  {d:2,q:'Which club beat Barcelona in the 2025 Women’s Champions League final?',a:'Arsenal',w:['Chelsea','Lyon','Wolfsburg']},
  {d:3,q:'Which French club had won the Women’s Champions League a record eight times by 2025?',a:'Lyon',w:['Paris Saint-Germain','Montpellier','Juvisy']}
+);
+BANK.push(
+ {id:'vieira',cat:'Career path',q:'Name a club Patrick Vieira played for at senior level.',
+  a:['Arsenal|4|gunners','Juventus|2|juve','Inter Milan|2|inter','Manchester City|2|man city','AC Milan|1|milan','Cannes|1|as cannes']},
+ {id:'zola',cat:'Career path',q:'Name a club Gianfranco Zola played for at senior level.',
+  a:['Chelsea|4','Napoli|2','Parma|2','Cagliari|1','Torres|1','Nuorese|1']},
+ {id:'hughes-m',cat:'Dugout',q:'Name a club or country Mark Hughes managed (up to mid-2025).',
+  a:['Manchester City|3|man city','Blackburn Rovers|3|blackburn','Stoke City|3|stoke','Wales|3','Fulham|2','Southampton|2|saints','Queens Park Rangers|2|qpr','Bradford City|1|bradford']}
+);
+PUTTS.push(
+ {d:1,q:'Which club did Gianfranco Zola play for in the Premier League?',a:'Chelsea',w:['Arsenal','West Ham United','Tottenham Hotspur']},
+ {d:3,q:'With which club did Gianfranco Zola win the UEFA Cup in 1995?',a:'Parma',w:['Napoli','Juventus','Lazio']},
+ {d:2,q:'Which French club did Patrick Vieira leave to join AC Milan in 1995?',a:'Cannes',w:['Monaco','Marseille','Nantes']},
+ {d:2,q:'In which year did Patrick Vieira leave Arsenal for Juventus?',a:'2005',w:['2003','2004','2006']},
+ {d:2,q:'Which club did Mark Hughes manage after leaving the Wales job in 2004?',a:'Blackburn Rovers',w:['Fulham','Manchester City','Stoke City']},
+ {d:3,q:'Which club did Mark Hughes manage from 2013 until January 2018?',a:'Stoke City',w:['Queens Park Rangers','Southampton','Fulham']}
 );
