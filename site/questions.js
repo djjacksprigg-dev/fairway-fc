@@ -5,11 +5,12 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-05';
+const QUESTIONS_UPDATED='2026-12-06';
 const WHATS_NEW=[
-  'Patrick Vieira and Gianfranco Zola’s playing careers are now in the career questions',
-  'Mark Hughes’s managerial career joins the Dugout questions',
-  'New putting questions on Vieira, Zola and Hughes'
+  'Jimmy Floyd Hasselbaink’s playing career is now in the career questions',
+  'Kenny Dalglish’s managerial career joins the Dugout questions',
+  'New questions on the Euros semi-finals from 1984 to 1996',
+  'New putting questions on Dalglish, Hasselbaink and classic Euros finals'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1158,4 +1159,22 @@ PUTTS.push(
  {d:2,q:'In which year did Patrick Vieira leave Arsenal for Juventus?',a:'2005',w:['2003','2004','2006']},
  {d:2,q:'Which club did Mark Hughes manage after leaving the Wales job in 2004?',a:'Blackburn Rovers',w:['Fulham','Manchester City','Stoke City']},
  {d:3,q:'Which club did Mark Hughes manage from 2013 until January 2018?',a:'Stoke City',w:['Queens Park Rangers','Southampton','Fulham']}
+);
+
+// ---- Refresh 2026-12-06 ----
+BANK.push(
+ {id:'hasselbaink',cat:'Career path',q:'Name a club Jimmy Floyd Hasselbaink played for at senior level.',
+  a:['Chelsea|4','Leeds United|3|leeds','Middlesbrough|3|boro','Atlético Madrid|2|atletico madrid,atletico','Charlton Athletic|2|charlton','Cardiff City|2|cardiff','Boavista|1','Campomaiorense|1','AZ|1|az alkmaar','Telstar|1','Neerlandia|1']},
+ {id:'dalglish-m',cat:'Dugout',q:'Name a club Kenny Dalglish managed (caretaker spells count).',
+  a:['Liverpool|4','Blackburn Rovers|3|blackburn','Newcastle United|3|newcastle,toon','Celtic|2']},
+ {id:'euro-semis-84-96',cat:'Euros',q:'Name a country that reached a men’s Euros semi-final between 1984 and 1996.',
+  a:['Germany|4|west germany','England|4','France|3','Netherlands|3|holland','Italy|3','Denmark|3','Spain|2','Portugal|2','Czech Republic|2|czechia','Sweden|2','Soviet Union|1|ussr']}
+);
+PUTTS.push(
+ {d:1,q:'Which club did Kenny Dalglish join from Celtic in 1977?',a:'Liverpool',w:['Manchester United','Arsenal','Everton']},
+ {d:2,q:'Which Spanish club did Jimmy Floyd Hasselbaink join from Leeds United in 1999?',a:'Atlético Madrid',w:['Real Madrid','Valencia','Deportivo La Coruña']},
+ {d:2,q:'Which country won Euro 92 after being called up as a late replacement for Yugoslavia?',a:'Denmark',w:['Sweden','Netherlands','Germany']},
+ {d:2,q:'Marco van Basten scored his famous volley in the Euro 88 final against which country?',a:'Soviet Union',w:['West Germany','Italy','Republic of Ireland']},
+ {d:3,q:'Who scored the golden goal that won the Euro 96 final for Germany?',a:'Oliver Bierhoff',w:['Jürgen Klinsmann','Andreas Möller','Matthias Sammer']},
+ {d:3,q:'Kenny Dalglish was Celtic’s caretaker when they won the 2000 Scottish League Cup final against which club?',a:'Aberdeen',w:['Rangers','Hearts','Dundee United']}
 );
