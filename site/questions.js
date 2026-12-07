@@ -5,12 +5,12 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-06';
+const QUESTIONS_UPDATED='2026-12-07';
 const WHATS_NEW=[
-  'Jimmy Floyd Hasselbaink’s playing career is now in the career questions',
-  'Kenny Dalglish’s managerial career joins the Dugout questions',
-  'New questions on the Euros semi-finals from 1984 to 1996',
-  'New putting questions on Dalglish, Hasselbaink and classic Euros finals'
+  'Dwight Yorke’s playing career is now in the career questions',
+  'Bill Shankly’s managerial career joins the Dugout questions',
+  'New questions on the World Cup semi-finalists of 1982 and 1986',
+  'New putting questions on Shankly, Yorke and Paolo Rossi’s 1982 hat-trick'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1177,4 +1177,22 @@ PUTTS.push(
  {d:2,q:'Marco van Basten scored his famous volley in the Euro 88 final against which country?',a:'Soviet Union',w:['West Germany','Italy','Republic of Ireland']},
  {d:3,q:'Who scored the golden goal that won the Euro 96 final for Germany?',a:'Oliver Bierhoff',w:['Jürgen Klinsmann','Andreas Möller','Matthias Sammer']},
  {d:3,q:'Kenny Dalglish was Celtic’s caretaker when they won the 2000 Scottish League Cup final against which club?',a:'Aberdeen',w:['Rangers','Hearts','Dundee United']}
+);
+
+// ---- Refresh 2026-12-07 ----
+BANK.push(
+ {id:'yorke',cat:'Career path',q:'Name a club Dwight Yorke played for between 1989 and 2009.',
+  a:['Manchester United|4|man utd,man united','Aston Villa|3|villa','Blackburn Rovers|2|blackburn','Birmingham City|2|birmingham','Sunderland|2','Sydney FC|1|sydney']},
+ {id:'shankly-m',cat:'Dugout',q:'Name a club Bill Shankly managed.',
+  a:['Liverpool|4','Huddersfield Town|2|huddersfield','Carlisle United|2|carlisle','Grimsby Town|1|grimsby','Workington|1|workington afc']},
+ {id:'wc82-86-semis',cat:'World Cup',q:'Name a country that reached a men’s World Cup semi-final in 1982 or 1986.',
+  a:['West Germany|4|germany','Argentina|4','Italy|3','France|3','Belgium|2','Poland|1']}
+);
+PUTTS.push(
+ {d:1,q:'Which club did Bill Shankly manage from 1959 to 1974?',a:'Liverpool',w:['Everton','Huddersfield Town','Leeds United']},
+ {d:2,q:'Which club did Dwight Yorke join Manchester United from in 1998?',a:'Aston Villa',w:['Blackburn Rovers','Birmingham City','Sunderland']},
+ {d:2,q:'Which country did Dwight Yorke captain at the 2006 World Cup?',a:'Trinidad and Tobago',w:['Jamaica','Barbados','Haiti']},
+ {d:3,q:'Which club did Bill Shankly manage immediately before Liverpool?',a:'Huddersfield Town',w:['Grimsby Town','Carlisle United','Workington']},
+ {d:2,q:'Who scored a hat-trick as Italy beat Brazil 3–2 at the 1982 World Cup?',a:'Paolo Rossi',w:['Alessandro Altobelli','Marco Tardelli','Bruno Conti']},
+ {d:3,q:'Which country beat France in the first World Cup penalty shoot-out, in the 1982 semi-final?',a:'West Germany',w:['Italy','Poland','Spain']}
 );
