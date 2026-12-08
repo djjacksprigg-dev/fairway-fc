@@ -5,12 +5,12 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-07';
+const QUESTIONS_UPDATED='2026-12-08';
 const WHATS_NEW=[
-  'Dwight Yorke’s playing career is now in the career questions',
-  'Bill Shankly’s managerial career joins the Dugout questions',
-  'New questions on the World Cup semi-finalists of 1982 and 1986',
-  'New putting questions on Shankly, Yorke and Paolo Rossi’s 1982 hat-trick'
+  'Mark Hughes’s playing career is now in the career questions',
+  'Graham Taylor’s managerial career joins the Dugout questions',
+  'New question on the World Cup semi-finalists from 1954 to 1970',
+  'New putting questions on Hughes, Taylor and Just Fontaine’s 13 goals in 1958'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1195,4 +1195,22 @@ PUTTS.push(
  {d:3,q:'Which club did Bill Shankly manage immediately before Liverpool?',a:'Huddersfield Town',w:['Grimsby Town','Carlisle United','Workington']},
  {d:2,q:'Who scored a hat-trick as Italy beat Brazil 3–2 at the 1982 World Cup?',a:'Paolo Rossi',w:['Alessandro Altobelli','Marco Tardelli','Bruno Conti']},
  {d:3,q:'Which country beat France in the first World Cup penalty shoot-out, in the 1982 semi-final?',a:'West Germany',w:['Italy','Poland','Spain']}
+);
+
+// ---- Refresh 2026-12-08 ----
+BANK.push(
+ {id:'hughes-p',cat:'Career path',q:'Name a club Mark Hughes played for (loans count).',
+  a:['Manchester United|4|man utd,man united','Chelsea|3','Barcelona|3|barca','Bayern Munich|2|bayern,bayern munchen','Southampton|2|saints','Blackburn Rovers|2|blackburn','Everton|1']},
+ {id:'taylor-m',cat:'Dugout',q:'Name a club or country Graham Taylor managed.',
+  a:['England|4','Watford|4|hornets','Aston Villa|3|villa','Wolverhampton Wanderers|2|wolves','Lincoln City|1|lincoln']},
+ {id:'wc54-70-semis',cat:'World Cup',q:'Name a country that reached a men’s World Cup semi-final between 1954 and 1970.',
+  a:['West Germany|4|germany','Brazil|4','England|4','Italy|3','Uruguay|3','Portugal|3','Hungary|2','Sweden|2','France|2','Soviet Union|2|ussr','Chile|2','Czechoslovakia|1','Yugoslavia|1','Austria|1']}
+);
+PUTTS.push(
+ {d:1,q:'Which club did Mark Hughes join from Manchester United in 1986?',a:'Barcelona',w:['Real Madrid','Juventus','Bayern Munich']},
+ {d:3,q:'Mark Hughes scored both goals as Manchester United won the 1991 Cup Winners’ Cup final against which club?',a:'Barcelona',w:['Juventus','Legia Warsaw','Montpellier']},
+ {d:2,q:'Which club did Graham Taylor take from the Fourth Division to runners-up in the First Division in 1983?',a:'Watford',w:['Wimbledon','Swansea City','Luton Town']},
+ {d:3,q:'Which club did Graham Taylor manage before joining Watford in 1977?',a:'Lincoln City',w:['Grimsby Town','Scunthorpe United','Doncaster Rovers']},
+ {d:2,q:'Which country did Brazil beat in the 1958 World Cup final?',a:'Sweden',w:['France','West Germany','Hungary']},
+ {d:3,q:'Who scored a record 13 goals at a single World Cup, in 1958?',a:'Just Fontaine',w:['Pelé','Sándor Kocsis','Gerd Müller']}
 );
