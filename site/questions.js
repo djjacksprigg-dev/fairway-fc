@@ -5,12 +5,12 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-08';
+const QUESTIONS_UPDATED='2026-12-09';
 const WHATS_NEW=[
-  'Mark Hughes’s playing career is now in the career questions',
-  'Graham Taylor’s managerial career joins the Dugout questions',
-  'New question on the World Cup semi-finalists from 1954 to 1970',
-  'New putting questions on Hughes, Taylor and Just Fontaine’s 13 goals in 1958'
+  'Peter Beardsley’s playing career is now in the career questions',
+  'George Graham’s managerial career joins the Dugout questions',
+  'New questions on the World Cup semi-finalists from 1930 to 1938 and the Euros semi-finalists from 1960 to 1976',
+  'New putting questions on Arsenal at Anfield in 1989, Italy’s pre-war World Cups and Spain’s Euro 1964'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1213,4 +1213,24 @@ PUTTS.push(
  {d:3,q:'Which club did Graham Taylor manage before joining Watford in 1977?',a:'Lincoln City',w:['Grimsby Town','Scunthorpe United','Doncaster Rovers']},
  {d:2,q:'Which country did Brazil beat in the 1958 World Cup final?',a:'Sweden',w:['France','West Germany','Hungary']},
  {d:3,q:'Who scored a record 13 goals at a single World Cup, in 1958?',a:'Just Fontaine',w:['Pelé','Sándor Kocsis','Gerd Müller']}
+);
+
+// ---- Refresh 2026-12-09 ----
+BANK.push(
+ {id:'beardsley',cat:'Career path',q:'Name a club Peter Beardsley played for (loans count).',
+  a:['Newcastle United|4|newcastle,toon','Liverpool|4','Everton|3','Bolton Wanderers|2|bolton','Carlisle United|2|carlisle','Fulham|2','Manchester City|2|man city','Manchester United|1|man utd,man united','Hartlepool United|1|hartlepool','Vancouver Whitecaps|1|vancouver,whitecaps','Melbourne Knights|1|melbourne']},
+ {id:'graham-m',cat:'Dugout',q:'Name a club George Graham managed.',
+  a:['Arsenal|4|gunners','Tottenham Hotspur|3|spurs,tottenham','Leeds United|3|leeds','Millwall|2']},
+ {id:'wc30-38-semis',cat:'World Cup',q:'Name a country that reached a men’s World Cup semi-final between 1930 and 1938.',
+  a:['Italy|4','Uruguay|3','Argentina|3','Brazil|3','Germany|3','USA|2|united states,america','Hungary|2','Sweden|2','Czechoslovakia|2','Austria|2','Yugoslavia|1']},
+ {id:'euro-semis-60-76',cat:'Euros',q:'Name a country that reached a men’s Euros semi-final between 1960 and 1976.',
+  a:['West Germany|4|germany','Italy|4','Spain|3','England|3','Soviet Union|3|ussr','Netherlands|3|holland','Yugoslavia|2','Czechoslovakia|2','Hungary|2','Belgium|2','France|2','Denmark|1']}
+);
+PUTTS.push(
+ {d:2,q:'Who managed Arsenal to the 1988/89 league title, clinched in the last minute at Anfield?',a:'George Graham',w:['Terry Neill','Don Howe','Bertie Mee']},
+ {d:3,q:'George Graham’s Tottenham beat which club in the 1999 League Cup final?',a:'Leicester City',w:['Leeds United','Sunderland','Chelsea']},
+ {d:2,q:'Which club did Peter Beardsley join from Newcastle in 1987 for a British record fee?',a:'Liverpool',w:['Everton','Manchester United','Arsenal']},
+ {d:2,q:'Which country won the 1934 World Cup on home soil?',a:'Italy',w:['Czechoslovakia','Germany','Austria']},
+ {d:3,q:'Which country did Italy beat 4–2 in the 1938 World Cup final?',a:'Hungary',w:['Brazil','Sweden','Czechoslovakia']},
+ {d:2,q:'Which country won the 1964 European Championship on home soil, beating the Soviet Union in the final?',a:'Spain',w:['Hungary','Denmark','Italy']}
 );
