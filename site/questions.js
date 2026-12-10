@@ -5,12 +5,12 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-09';
+const QUESTIONS_UPDATED='2026-12-10';
 const WHATS_NEW=[
-  'Peter Beardsley’s playing career is now in the career questions',
-  'George Graham’s managerial career joins the Dugout questions',
-  'New questions on the World Cup semi-finalists from 1930 to 1938 and the Euros semi-finalists from 1960 to 1976',
-  'New putting questions on Arsenal at Anfield in 1989, Italy’s pre-war World Cups and Spain’s Euro 1964'
+  'Roy Keane’s playing career is now in the career questions',
+  'Don Revie’s managerial career joins the Dugout questions',
+  'New question on the World Cup top scorers from 1930 to 1982',
+  'New putting questions on Keane, Revie’s Leeds and World Cup Golden Boot winners'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1233,4 +1233,22 @@ PUTTS.push(
  {d:2,q:'Which country won the 1934 World Cup on home soil?',a:'Italy',w:['Czechoslovakia','Germany','Austria']},
  {d:3,q:'Which country did Italy beat 4–2 in the 1938 World Cup final?',a:'Hungary',w:['Brazil','Sweden','Czechoslovakia']},
  {d:2,q:'Which country won the 1964 European Championship on home soil, beating the Soviet Union in the final?',a:'Spain',w:['Hungary','Denmark','Italy']}
+);
+
+// ---- Refresh 2026-12-10 ----
+BANK.push(
+ {id:'roy-keane',cat:'Career path',q:'Name a club Roy Keane played for at senior level.',
+  a:['Manchester United|4|man utd,man united','Nottingham Forest|3|forest,nottm forest','Celtic|3','Cobh Ramblers|1|cobh']},
+ {id:'revie-m',cat:'Dugout',q:'Name a club or country Don Revie managed.',
+  a:['Leeds United|4|leeds','England|4','United Arab Emirates|2|uae','Al-Nasr|1|al nasr,al nasr dubai','Al-Ahly|1|al ahly']},
+ {id:'wc-boot-30-82',cat:'World Cup',p:1,q:'Name a player who was top or joint-top scorer at a men’s World Cup from 1930 to 1982 (FIFA’s official figures).',
+  a:['Eusébio|4|eusebio','Gerd Müller|4|gerd muller,muller','Just Fontaine|3|fontaine','Paolo Rossi|3|rossi','Mario Kempes|3|kempes','Garrincha|3','Grzegorz Lato|2|lato','Sándor Kocsis|2|sandor kocsis,kocsis','Leônidas|2|leonidas','Vavá|2|vava','Guillermo Stábile|1|stabile,guillermo stabile','Oldřich Nejedlý|1|oldrich nejedly,nejedly','Ademir|1|ademir de menezes','Leonel Sánchez|1|leonel sanchez','Flórián Albert|1|florian albert','Valentin Ivanov|1|ivanov','Dražan Jerković|1|drazan jerkovic,jerkovic']}
+);
+PUTTS.push(
+ {d:2,q:'Which club did Roy Keane join Manchester United from in 1993?',a:'Nottingham Forest',w:['Cobh Ramblers','Blackburn Rovers','Celtic']},
+ {d:2,q:'Which club did Roy Keane join in December 2005 after leaving Manchester United?',a:'Celtic',w:['Rangers','Real Madrid','Sunderland']},
+ {d:2,q:'Which club did Don Revie lead to its first top-flight title, in 1968/69?',a:'Leeds United',w:['Derby County','Everton','Manchester City']},
+ {d:3,q:'Which national team did Don Revie leave the England job to manage in 1977?',a:'United Arab Emirates',w:['Saudi Arabia','Kuwait','Qatar']},
+ {d:2,q:'Who won the Golden Boot at the 1970 World Cup?',a:'Gerd Müller',w:['Pelé','Jairzinho','Teófilo Cubillas']},
+ {d:3,q:'Which Polish winger won the Golden Boot at the 1974 World Cup?',a:'Grzegorz Lato',w:['Kazimierz Deyna','Andrzej Szarmach','Zbigniew Boniek']}
 );
