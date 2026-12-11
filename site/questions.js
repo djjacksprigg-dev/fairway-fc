@@ -5,12 +5,12 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-10';
+const QUESTIONS_UPDATED='2026-12-11';
 const WHATS_NEW=[
-  'Roy Keane’s playing career is now in the career questions',
-  'Don Revie’s managerial career joins the Dugout questions',
-  'New question on the World Cup top scorers from 1930 to 1982',
-  'New putting questions on Keane, Revie’s Leeds and World Cup Golden Boot winners'
+  'Steve McManaman’s playing career is now in the career questions',
+  'Sir Alf Ramsey’s managerial career joins the Dugout questions',
+  'New question on the countries that finished third at the World Cup from 1974 to 2022',
+  'New putting questions on Ramsey, McManaman’s Real Madrid days and World Cup third-place play-offs'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1251,4 +1251,22 @@ PUTTS.push(
  {d:3,q:'Which national team did Don Revie leave the England job to manage in 1977?',a:'United Arab Emirates',w:['Saudi Arabia','Kuwait','Qatar']},
  {d:2,q:'Who won the Golden Boot at the 1970 World Cup?',a:'Gerd Müller',w:['Pelé','Jairzinho','Teófilo Cubillas']},
  {d:3,q:'Which Polish winger won the Golden Boot at the 1974 World Cup?',a:'Grzegorz Lato',w:['Kazimierz Deyna','Andrzej Szarmach','Zbigniew Boniek']}
+);
+
+// ---- Refresh 2026-12-11 ----
+BANK.push(
+ {id:'mcmanaman',cat:'Career path',q:'Name a club Steve McManaman played for at senior level.',
+  a:['Liverpool|4','Real Madrid|3|madrid','Manchester City|2|man city']},
+ {id:'ramsey-m',cat:'Dugout',q:'Name a club or country Alf Ramsey managed in English football (caretaker spells count).',
+  a:['England|4|three lions','Ipswich Town|3|ipswich','Birmingham City|1|birmingham']},
+ {id:'wc-third-74-22',cat:'World Cup',q:'Name a country that finished third at a men’s World Cup between 1974 and 2022.',
+  a:['Germany|4','Croatia|3','Netherlands|3|holland','Belgium|3','Brazil|3','Italy|2','France|2','Poland|2','Sweden|2','Turkey|1|turkiye']}
+);
+PUTTS.push(
+ {d:1,q:'Who managed England to victory at the 1966 World Cup?',a:'Alf Ramsey',w:['Walter Winterbottom','Don Revie','Joe Mercer']},
+ {d:3,q:'Which club did Alf Ramsey manage in 1977/78, his last job in English club football?',a:'Birmingham City',w:['Aston Villa','Coventry City','Derby County']},
+ {d:1,q:'Which club did Steve McManaman join from Liverpool on a free transfer in 1999?',a:'Real Madrid',w:['Barcelona','Juventus','Lazio']},
+ {d:2,q:'Steve McManaman scored a volley in the 2000 Champions League final against which club?',a:'Valencia',w:['Bayern Munich','Manchester United','Barcelona']},
+ {d:2,q:'Which country did Belgium beat 2–0 in the third-place play-off at the 2018 World Cup?',a:'England',w:['France','Croatia','Russia']},
+ {d:3,q:'Hakan Şükür scored after 11 seconds for which country in the 2002 World Cup third-place play-off?',a:'Turkey',w:['Senegal','USA','Spain']}
 );
