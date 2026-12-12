@@ -5,12 +5,12 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-11';
+const QUESTIONS_UPDATED='2026-12-12';
 const WHATS_NEW=[
-  'Steve McManaman’s playing career is now in the career questions',
-  'Sir Alf Ramsey’s managerial career joins the Dugout questions',
-  'New question on the countries that finished third at the World Cup from 1974 to 2022',
-  'New putting questions on Ramsey, McManaman’s Real Madrid days and World Cup third-place play-offs'
+  'Les Ferdinand’s Premier League clubs are now in the career questions',
+  'Joe Royle’s managerial career joins the Dugout questions',
+  'New question on the winners of the EFL Trophy from 2010 to 2025',
+  'New putting questions on Royle’s Everton, Chelsea’s 2017 title and recent EFL Trophy finals'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1269,4 +1269,22 @@ PUTTS.push(
  {d:2,q:'Steve McManaman scored a volley in the 2000 Champions League final against which club?',a:'Valencia',w:['Bayern Munich','Manchester United','Barcelona']},
  {d:2,q:'Which country did Belgium beat 2–0 in the third-place play-off at the 2018 World Cup?',a:'England',w:['France','Croatia','Russia']},
  {d:3,q:'Hakan Şükür scored after 11 seconds for which country in the 2002 World Cup third-place play-off?',a:'Turkey',w:['Senegal','USA','Spain']}
+);
+
+// ---- Refresh 2026-12-12 ----
+BANK.push(
+ {id:'ferdinand-pl',cat:'Career path',q:'Name a club Les Ferdinand played for in the Premier League.',
+  a:['Newcastle United|4|newcastle,toon','Tottenham Hotspur|4|spurs,tottenham','Queens Park Rangers|3|qpr','West Ham United|2|west ham,hammers','Leicester City|2|leicester','Bolton Wanderers|1|bolton']},
+ {id:'royle-m',cat:'Dugout',q:'Name a club Joe Royle managed (caretaker spells count).',
+  a:['Everton|4|toffees','Manchester City|3|man city','Oldham Athletic|3|oldham','Ipswich Town|2|ipswich']},
+ {id:'efl-trophy',cat:'EFL',q:'Name a club that won the Football League Trophy (EFL Trophy) final between 2010 and 2025.',
+  a:['Sunderland|3','Portsmouth|3|pompey','Southampton|3|saints','Bolton Wanderers|3|bolton','Peterborough United|3|posh,peterborough','Coventry City|2|coventry','Bristol City|2','Barnsley|2','Lincoln City|2|lincoln','Rotherham United|2|rotherham','Salford City|2|salford','Carlisle United|1|carlisle','Chesterfield|1','Crewe Alexandra|1|crewe']}
+);
+PUTTS.push(
+ {d:1,q:'Which club won the 2016/17 Premier League in Antonio Conte’s first season?',a:'Chelsea',w:['Tottenham Hotspur','Manchester City','Liverpool']},
+ {d:2,q:'Which club did Les Ferdinand join from Queens Park Rangers in 1995?',a:'Newcastle United',w:['Tottenham Hotspur','Liverpool','Blackburn Rovers']},
+ {d:2,q:'Joe Royle managed which club to victory over Manchester United in the 1995 FA Cup final?',a:'Everton',w:['Liverpool','Blackburn Rovers','Crystal Palace']},
+ {d:2,q:'Who managed Oldham Athletic to the 1990 League Cup final and into the first Premier League season?',a:'Joe Royle',w:['Howard Kendall','Lou Macari','Graham Taylor']},
+ {d:3,q:'Which club won the delayed 2020 EFL Trophy final in March 2021, beating Portsmouth on penalties?',a:'Salford City',w:['Sunderland','Tranmere Rovers','Rotherham United']},
+ {d:3,q:'Peterborough United retained the EFL Trophy in 2025 by beating which club in the final?',a:'Birmingham City',w:['Wrexham','Blackpool','Bolton Wanderers']}
 );
