@@ -5,12 +5,12 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-12';
+const QUESTIONS_UPDATED='2026-12-13';
 const WHATS_NEW=[
-  'Les Ferdinand’s Premier League clubs are now in the career questions',
-  'Joe Royle’s managerial career joins the Dugout questions',
-  'New question on the winners of the EFL Trophy from 2010 to 2025',
-  'New putting questions on Royle’s Everton, Chelsea’s 2017 title and recent EFL Trophy finals'
+  'Jürgen Klinsmann’s European clubs are now in the career questions',
+  'Howard Kendall’s managerial career joins the Dugout questions',
+  'New question on the winners of the UEFA Super Cup from 2000 to 2025',
+  'New putting questions on Klinsmann, Kendall’s Everton and recent Super Cups'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1287,4 +1287,22 @@ PUTTS.push(
  {d:2,q:'Who managed Oldham Athletic to the 1990 League Cup final and into the first Premier League season?',a:'Joe Royle',w:['Howard Kendall','Lou Macari','Graham Taylor']},
  {d:3,q:'Which club won the delayed 2020 EFL Trophy final in March 2021, beating Portsmouth on penalties?',a:'Salford City',w:['Sunderland','Tranmere Rovers','Rotherham United']},
  {d:3,q:'Peterborough United retained the EFL Trophy in 2025 by beating which club in the final?',a:'Birmingham City',w:['Wrexham','Blackpool','Bolton Wanderers']}
+);
+
+// ---- Refresh 2026-12-13 ----
+BANK.push(
+ {id:'klinsmann',cat:'Career path',q:'Name a European club Jürgen Klinsmann played for at senior level.',
+  a:['Tottenham Hotspur|4|spurs,tottenham','Bayern Munich|3|bayern,bayern munchen','Inter Milan|3|inter,internazionale','VfB Stuttgart|3|stuttgart','Monaco|2|as monaco','Sampdoria|2','Stuttgarter Kickers|1|kickers']},
+ {id:'kendall-m',cat:'Dugout',q:'Name a club Howard Kendall managed (player-manager spells count).',
+  a:['Everton|4|toffees','Manchester City|3|man city','Blackburn Rovers|2|blackburn','Athletic Bilbao|2|athletic club,bilbao','Sheffield United|2|sheff utd,blades','Notts County|1|notts','Xanthi|1|skoda xanthi','Ethnikos Piraeus|1|ethnikos']},
+ {id:'super-cup',cat:'Europe',q:'Name a club that won the UEFA Super Cup between 2000 and 2025.',
+  a:['Real Madrid|4|madrid','Barcelona|4|barca','Liverpool|3','Chelsea|3','Bayern Munich|3|bayern,bayern munchen','Atlético Madrid|3|atletico','Manchester City|3|man city','AC Milan|2|milan','Sevilla|2','Paris Saint-Germain|2|psg,paris','Valencia|2','Galatasaray|1|gala','Zenit Saint Petersburg|1|zenit']}
+);
+PUTTS.push(
+ {d:1,q:'Which club did Howard Kendall lead to the First Division title in 1984/85 and 1986/87?',a:'Everton',w:['Liverpool','Manchester United','Arsenal']},
+ {d:2,q:'Jürgen Klinsmann joined Tottenham Hotspur in 1994 from which club?',a:'Monaco',w:['Inter Milan','Bayern Munich','VfB Stuttgart']},
+ {d:2,q:'Which national team did Jürgen Klinsmann coach at the 2014 World Cup?',a:'USA',w:['Germany','Switzerland','Australia']},
+ {d:2,q:'Which club beat Tottenham Hotspur on penalties to win the 2025 UEFA Super Cup?',a:'Paris Saint-Germain',w:['Real Madrid','Liverpool','Barcelona']},
+ {d:3,q:'Everton beat which club in the 1985 European Cup Winners’ Cup final?',a:'Rapid Vienna',w:['Bayern Munich','Ajax','Dynamo Kyiv']},
+ {d:3,q:'Galatasaray won the 2000 UEFA Super Cup with a golden goal against which club?',a:'Real Madrid',w:['Arsenal','Barcelona','Deportivo La Coruña']}
 );
