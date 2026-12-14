@@ -5,12 +5,12 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-13';
+const QUESTIONS_UPDATED='2026-12-14';
 const WHATS_NEW=[
-  'Jürgen Klinsmann’s European clubs are now in the career questions',
-  'Howard Kendall’s managerial career joins the Dugout questions',
-  'New question on the winners of the UEFA Super Cup from 2000 to 2025',
-  'New putting questions on Klinsmann, Kendall’s Everton and recent Super Cups'
+  'Harry Kane’s BBC Sports Personality of the Year win is now in the questions',
+  'Mary Earps has been added to the Sports Personality question',
+  'New questions on League One champions and Scottish title-winning managers',
+  'New question on England goalkeepers with 50 or more caps'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -90,8 +90,8 @@ const BANK=[
   a:['Wayne Rooney|4','David Beckham|4','Steven Gerrard|3','Harry Kane|3','Frank Lampard|3','Peter Shilton|3','Ashley Cole|2','Bobby Charlton|2','Bobby Moore|2','Billy Wright|1']},
  {id:'eng-goals',cat:'Three Lions',p:1,q:'Name a player who scored 30 or more goals for England’s men (up to mid-2025).',
   a:['Harry Kane|4','Wayne Rooney|4','Gary Lineker|3','Alan Shearer|3','Michael Owen|3','Bobby Charlton|2','Jimmy Greaves|2','Tom Finney|1','Nat Lofthouse|1']},
- {id:'spoty',cat:'Three Lions',p:1,q:'Name a footballer who won BBC Sports Personality of the Year (up to 2024).',
-  a:['David Beckham|4','Paul Gascoigne|3|gazza','Michael Owen|3','Ryan Giggs|2','Bobby Moore|2']},
+ {id:'spoty',cat:'Three Lions',p:1,q:'Name a footballer who won BBC Sports Personality of the Year (up to 2026).',
+  a:['David Beckham|4','Harry Kane|3','Paul Gascoigne|3|gazza','Michael Owen|3','Mary Earps|3|earps','Ryan Giggs|2','Bobby Moore|2']},
  {id:'cr7',cat:'Career path',q:'Name a club Cristiano Ronaldo has played for at senior level.',
   a:['Manchester United|4|man utd,man united','Real Madrid|4|madrid','Juventus|3|juve','Al Nassr|2','Sporting CP|1|sporting,sporting lisbon']},
  {id:'zlatan',cat:'Career path',q:'Name a club Zlatan Ibrahimović played for at senior level.',
@@ -1305,4 +1305,22 @@ PUTTS.push(
  {d:2,q:'Which club beat Tottenham Hotspur on penalties to win the 2025 UEFA Super Cup?',a:'Paris Saint-Germain',w:['Real Madrid','Liverpool','Barcelona']},
  {d:3,q:'Everton beat which club in the 1985 European Cup Winners’ Cup final?',a:'Rapid Vienna',w:['Bayern Munich','Ajax','Dynamo Kyiv']},
  {d:3,q:'Galatasaray won the 2000 UEFA Super Cup with a golden goal against which club?',a:'Real Madrid',w:['Arsenal','Barcelona','Deportivo La Coruña']}
+);
+
+// ---- Refresh 2026-12-14 ----
+BANK.push(
+ {id:'l1-champs',cat:'EFL',q:'Name a club that won the League One title between 2004/05 and 2024/25.',
+  a:['Wigan Athletic|4|wigan','Birmingham City|3|birmingham,blues','Portsmouth|3|pompey','Sheffield United|3|sheff utd,blades','Wolverhampton Wanderers|3|wolves','Leicester City|3|leicester','Norwich City|3|norwich','Luton Town|3|luton','Coventry City|2|coventry','Brighton & Hove Albion|2|brighton','Swansea City|2|swansea','Hull City|2|hull','Charlton Athletic|2|charlton','Plymouth Argyle|2|plymouth','Bristol City|2','Doncaster Rovers|1|doncaster','Scunthorpe United|1|scunthorpe','Southend United|1|southend']},
+ {id:'scot-title-mgrs',cat:'Scotland',p:1,q:'Name a manager who won the Scottish top-flight title between 1999/2000 and 2024/25.',
+  a:['Brendan Rodgers|4','Ange Postecoglou|3|ange','Martin O’Neill|3|martin oneill','Gordon Strachan|3','Neil Lennon|3','Walter Smith|3','Steven Gerrard|3','Alex McLeish|2|big eck','Ronny Deila|2','Dick Advocaat|1']},
+ {id:'eng-gk-50',cat:'Three Lions',p:1,q:'Name a goalkeeper who won 50 or more caps for England’s men (up to mid-2025).',
+  a:['Peter Shilton|4','Jordan Pickford|4','David Seaman|3','Joe Hart|3','Gordon Banks|3','Ray Clemence|2','David James|2']}
+);
+PUTTS.push(
+ {d:1,q:'Who won BBC Sports Personality of the Year in 2026?',a:'Harry Kane',w:['Rory McIlroy','Luke Littler','Amy Hunt']},
+ {d:2,q:'Harry Kane became England’s most-capped man in 2026, passing whose record of 125 caps?',a:'Peter Shilton',w:['Wayne Rooney','David Beckham','Bobby Moore']},
+ {d:2,q:'Which club won League One in 2024/25 with a record 111 points?',a:'Birmingham City',w:['Wrexham','Stockport County','Charlton Athletic']},
+ {d:2,q:'Which goalkeeper won BBC Sports Personality of the Year in 2023?',a:'Mary Earps',w:['Jordan Pickford','Hannah Hampton','Aaron Ramsdale']},
+ {d:3,q:'Before Harry Kane in 2026, who was the last male footballer to win BBC Sports Personality of the Year?',a:'Ryan Giggs',w:['David Beckham','Wayne Rooney','Michael Owen']},
+ {d:3,q:'Which Dutch manager led Rangers to the 1999/2000 Scottish title?',a:'Dick Advocaat',w:['Guus Hiddink','Ronald Koeman','Louis van Gaal']}
 );
