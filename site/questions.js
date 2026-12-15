@@ -5,12 +5,11 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-14';
+const QUESTIONS_UPDATED='2026-12-15';
 const WHATS_NEW=[
-  'Harry Kane’s BBC Sports Personality of the Year win is now in the questions',
-  'Mary Earps has been added to the Sports Personality question',
-  'New questions on League One champions and Scottish title-winning managers',
-  'New question on England goalkeepers with 50 or more caps'
+  'New question on League Two champions since 2004/05',
+  'New question on Scottish Championship winners',
+  'Marcel Desailly’s career path is now in the questions'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1323,4 +1322,22 @@ PUTTS.push(
  {d:2,q:'Which goalkeeper won BBC Sports Personality of the Year in 2023?',a:'Mary Earps',w:['Jordan Pickford','Hannah Hampton','Aaron Ramsdale']},
  {d:3,q:'Before Harry Kane in 2026, who was the last male footballer to win BBC Sports Personality of the Year?',a:'Ryan Giggs',w:['David Beckham','Wayne Rooney','Michael Owen']},
  {d:3,q:'Which Dutch manager led Rangers to the 1999/2000 Scottish title?',a:'Dick Advocaat',w:['Guus Hiddink','Ronald Koeman','Louis van Gaal']}
+);
+
+// ---- Refresh 2026-12-15 ----
+BANK.push(
+ {id:'desailly',cat:'Career path',q:'Name a club Marcel Desailly played for at senior level.',
+  a:['Chelsea|4','AC Milan|3|milan','Marseille|3|om,olympique marseille','Nantes|2|fc nantes','Al-Gharafa|1|al gharafa','Qatar SC|1|qatar sports club']},
+ {id:'l2-champs',cat:'EFL',q:'Name a club that won the League Two title between 2004/05 and 2024/25.',
+  a:['Portsmouth|3|pompey','Brentford|3|bees','Lincoln City|3|lincoln','MK Dons|2|milton keynes dons','Leyton Orient|2|orient','Stockport County|2|stockport','Doncaster Rovers|2|doncaster','Swindon Town|2|swindon','Chesterfield|2','Burton Albion|2|burton','Northampton Town|2|northampton,cobblers','Accrington Stanley|2|accrington','Notts County|2','Forest Green Rovers|2|forest green,fgr','Yeovil Town|1|yeovil','Carlisle United|1|carlisle','Walsall|1','Gillingham|1|gills','Cheltenham Town|1|cheltenham']},
+ {id:'scot-champ-tier2',cat:'Scotland',q:'Name a club that won the Scottish Championship (second tier) between 2013/14 and 2024/25.',
+  a:['Rangers|4','Hearts|3|heart of midlothian','Hibernian|3|hibs','Dundee United|3|dundee utd,arabs','Dundee|2|dark blues','Kilmarnock|2|killie','St Mirren|2|saint mirren,buddies','Ross County|2|county','Falkirk|2|bairns']}
+);
+PUTTS.push(
+ {d:1,q:'Which club did Marcel Desailly join from AC Milan in 1998?',a:'Chelsea',w:['Arsenal','Liverpool','Manchester United']},
+ {d:2,q:'Marcel Desailly won the Champions League with Marseille in 1993 and with which club in 1994?',a:'AC Milan',w:['Juventus','Barcelona','Monaco']},
+ {d:2,q:'Which Lancashire club won League Two in 2017/18?',a:'Accrington Stanley',w:['Morecambe','Fleetwood Town','Bury']},
+ {d:2,q:'Which Gloucestershire club, known for its all-vegan menu, won League Two in 2021/22?',a:'Forest Green Rovers',w:['Cheltenham Town','Bristol Rovers','Exeter City']},
+ {d:3,q:'Which club won the first Scottish Championship title, in 2013/14?',a:'Dundee',w:['Hamilton Academical','Falkirk','Queen of the South']},
+ {d:3,q:'Which club won the League Two title in 2008/09?',a:'Brentford',w:['Exeter City','Wycombe Wanderers','Bury']}
 );
