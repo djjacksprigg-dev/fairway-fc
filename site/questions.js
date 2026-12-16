@@ -5,11 +5,12 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-15';
+const QUESTIONS_UPDATED='2026-12-16';
 const WHATS_NEW=[
-  'New question on League Two champions since 2004/05',
-  'New question on Scottish Championship winners',
-  'Marcel Desailly’s career path is now in the questions'
+  'Rangers’ Scottish League Cup final win over Hibs is now in the questions, and the League Cup winners list runs to 2026/27',
+  'New question on every Scottish League Cup finalist since 2015/16',
+  'Jimmy Greaves’ career path and Gordon Strachan’s managerial clubs are new',
+  'A new question on Mamelodi Sundowns reaching the Intercontinental Cup final'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -729,7 +730,7 @@ PUTTS.push(
 BANK.push(
  {id:'ucl-90s',cat:'Champions League',q:'Name a club that won the European Cup or Champions League between 1990 and 1999.',
   a:['Manchester United|4|man utd,man united','Real Madrid|3|madrid','AC Milan|3|milan','Barcelona|3|barca','Juventus|3|juve','Ajax|2','Borussia Dortmund|2|dortmund,bvb','Marseille|2|om,olympique marseille','Red Star Belgrade|1|red star,crvena zvezda']},
- {id:'scot-lg-cup',cat:'Scotland',q:'Name a club that won the Scottish League Cup between 1999/2000 and 2024/25.',
+ {id:'scot-lg-cup',cat:'Scotland',q:'Name a club that won the Scottish League Cup between 1999/2000 and 2026/27.',
   a:['Celtic|4','Rangers|4','Aberdeen|2|dons','Hibernian|2|hibs','St Johnstone|2|saints','Ross County|1|county','Livingston|1|livi','Kilmarnock|1|killie','St Mirren|1|buddies']},
  {id:'wc-home-win',cat:'World Cup',q:'Name a country that won the men’s World Cup on home soil (up to 2026).',
   a:['England|4','France|3','Argentina|3','Germany|2|west germany','Italy|2','Uruguay|2']}
@@ -1340,4 +1341,22 @@ PUTTS.push(
  {d:2,q:'Which Gloucestershire club, known for its all-vegan menu, won League Two in 2021/22?',a:'Forest Green Rovers',w:['Cheltenham Town','Bristol Rovers','Exeter City']},
  {d:3,q:'Which club won the first Scottish Championship title, in 2013/14?',a:'Dundee',w:['Hamilton Academical','Falkirk','Queen of the South']},
  {d:3,q:'Which club won the League Two title in 2008/09?',a:'Brentford',w:['Exeter City','Wycombe Wanderers','Bury']}
+);
+
+// ---- Refresh 2026-12-16 ----
+BANK.push(
+ {id:'greaves',cat:'Career path',q:'Name a club Jimmy Greaves played for in the Football League or Serie A.',
+  a:['Tottenham Hotspur|4|spurs,tottenham','Chelsea|3','West Ham United|3|west ham,hammers','AC Milan|2|milan']},
+ {id:'strachan-m',cat:'Dugout',q:'Name a club or country Gordon Strachan managed.',
+  a:['Celtic|4','Scotland|3','Southampton|3|saints','Middlesbrough|2|boro','Coventry City|2|coventry']},
+ {id:'scot-lg-cup-finalists',cat:'Scotland',q:'Name a club that played in a Scottish League Cup final between 2015/16 and 2026/27.',
+  a:['Celtic|4','Rangers|4','Hibernian|3|hibs','Aberdeen|3|dons','St Mirren|2|saint mirren,buddies','Motherwell|2','St Johnstone|2|saints','Livingston|2|livi','Ross County|1|county']}
+);
+PUTTS.push(
+ {d:2,q:'Which club beat 10-man Hibernian 3–1 in the Scottish League Cup final in December 2026?',a:'Rangers',w:['Celtic','Hearts','Aberdeen']},
+ {d:2,q:'Which club beat Celtic in the Scottish League Cup final in December 2025?',a:'St Mirren',w:['Hearts','Aberdeen','Motherwell']},
+ {d:3,q:'Which South African club beat Palmeiras on penalties in December 2026 to reach the FIFA Intercontinental Cup final?',a:'Mamelodi Sundowns',w:['Orlando Pirates','Kaizer Chiefs','SuperSport United']},
+ {d:2,q:'Which Italian club did Jimmy Greaves play for in 1961 before joining Tottenham?',a:'AC Milan',w:['Juventus','Inter Milan','Roma']},
+ {d:3,q:'Who is the all-time leading scorer in English top-flight football, with 357 goals?',a:'Jimmy Greaves',w:['Steve Bloomer','Dixie Dean','Alan Shearer']},
+ {d:2,q:'Gordon Strachan managed which club to the 2003 FA Cup final?',a:'Southampton',w:['Coventry City','Middlesbrough','Celtic']}
 );
