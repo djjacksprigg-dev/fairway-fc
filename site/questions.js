@@ -5,12 +5,11 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-16';
+const QUESTIONS_UPDATED='2026-12-17';
 const WHATS_NEW=[
-  'Rangers’ Scottish League Cup final win over Hibs is now in the questions, and the League Cup winners list runs to 2026/27',
-  'New question on every Scottish League Cup finalist since 2015/16',
-  'Jimmy Greaves’ career path and Gordon Strachan’s managerial clubs are new',
-  'A new question on Mamelodi Sundowns reaching the Intercontinental Cup final'
+  'PSG’s 2–0 win over Mamelodi Sundowns in the Intercontinental Cup final is now in the questions',
+  'New question on every club to be crowned world club champions since 2000',
+  'Ferran Torres’ career path and Ron Atkinson’s managerial clubs are new'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1359,4 +1358,22 @@ PUTTS.push(
  {d:2,q:'Which Italian club did Jimmy Greaves play for in 1961 before joining Tottenham?',a:'AC Milan',w:['Juventus','Inter Milan','Roma']},
  {d:3,q:'Who is the all-time leading scorer in English top-flight football, with 357 goals?',a:'Jimmy Greaves',w:['Steve Bloomer','Dixie Dean','Alan Shearer']},
  {d:2,q:'Gordon Strachan managed which club to the 2003 FA Cup final?',a:'Southampton',w:['Coventry City','Middlesbrough','Celtic']}
+);
+
+// ---- Refresh 2026-12-17 ----
+BANK.push(
+ {id:'world-club',cat:'Champions League',q:'Name a club that won the FIFA Club World Cup or the Intercontinental Cup between 2000 and 2026.',
+  a:['Real Madrid|4|madrid','Barcelona|4|barca','Chelsea|3','Liverpool|3','Manchester United|3|man utd,man united','Manchester City|3|man city','Bayern Munich|3|bayern,bayern munchen','Paris Saint-Germain|3|psg,paris','AC Milan|2|milan','Inter Milan|2|inter,internazionale','Corinthians|2','Porto|2|fc porto','Boca Juniors|2|boca','São Paulo|1|sao paulo','Internacional|1|inter porto alegre,sc internacional']},
+ {id:'ferran',cat:'Career path',q:'Name a club Ferran Torres has played for in a top-flight league (up to December 2026).',
+  a:['Barcelona|4|barca','Manchester City|3|man city','Valencia|3','Paris Saint-Germain|2|psg,paris']},
+ {id:'atkinson-m',cat:'Dugout',q:'Name a club Ron Atkinson managed.',
+  a:['Manchester United|4|man utd,man united','West Bromwich Albion|3|west brom,wba','Aston Villa|3|villa','Sheffield Wednesday|3|sheff wed,wednesday','Coventry City|2|coventry','Atlético Madrid|2|atletico madrid,atletico','Nottingham Forest|2|forest,nottm forest','Cambridge United|1|cambridge','Kettering Town|1|kettering']}
+);
+PUTTS.push(
+ {d:2,q:'Which club beat Mamelodi Sundowns 2–0 in Qatar to win the FIFA Intercontinental Cup in December 2026?',a:'Paris Saint-Germain',w:['Real Madrid','Bayern Munich','Chelsea']},
+ {d:3,q:'Who scored Paris Saint-Germain’s opening goal in the 2026 Intercontinental Cup final?',a:'Ferran Torres',w:['Ousmane Dembélé','Bradley Barcola','Gonçalo Ramos']},
+ {d:1,q:'Which club did Ferran Torres join from Manchester City in January 2022?',a:'Barcelona',w:['Real Madrid','Valencia','Atlético Madrid']},
+ {d:2,q:'Which Spanish club did Ron Atkinson manage in 1988/89?',a:'Atlético Madrid',w:['Real Betis','Valencia','Real Sociedad']},
+ {d:3,q:'Which club won the 2008 Club World Cup, beating LDU Quito in the final in Japan?',a:'Manchester United',w:['Barcelona','AC Milan','Liverpool']},
+ {d:2,q:'Which Brazilian club did Liverpool beat in the 2019 Club World Cup final?',a:'Flamengo',w:['Palmeiras','Grêmio','Santos']}
 );
