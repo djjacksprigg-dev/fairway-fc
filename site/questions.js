@@ -5,11 +5,11 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-17';
+const QUESTIONS_UPDATED='2026-12-18';
 const WHATS_NEW=[
-  'PSG’s 2–0 win over Mamelodi Sundowns in the Intercontinental Cup final is now in the questions',
-  'New question on every club to be crowned world club champions since 2000',
-  'Ferran Torres’ career path and Ron Atkinson’s managerial clubs are new'
+  'This week’s League Cup quarter-finals are in, with Manchester City, Liverpool, Crystal Palace and Everton through to the semi-finals',
+  'New question on all four League Cup semi-finalists, plus the semi-final draw',
+  'Joe Cole’s career path and Graeme Souness’s managerial clubs are new'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1376,4 +1376,22 @@ PUTTS.push(
  {d:2,q:'Which Spanish club did Ron Atkinson manage in 1988/89?',a:'Atlético Madrid',w:['Real Betis','Valencia','Real Sociedad']},
  {d:3,q:'Which club won the 2008 Club World Cup, beating LDU Quito in the final in Japan?',a:'Manchester United',w:['Barcelona','AC Milan','Liverpool']},
  {d:2,q:'Which Brazilian club did Liverpool beat in the 2019 Club World Cup final?',a:'Flamengo',w:['Palmeiras','Grêmio','Santos']}
+);
+
+// ---- Refresh 2026-12-18 ----
+BANK.push(
+ {id:'lg-cup-sf-2627',cat:'League Cup',q:'Name one of the four clubs that reached the 2026/27 League Cup semi-finals.',
+  a:['Manchester City|4|man city','Liverpool|4','Everton|3|toffees','Crystal Palace|2|palace']},
+ {id:'joe-cole',cat:'Career path',q:'Name a club Joe Cole played for (loans count).',
+  a:['Chelsea|4','West Ham United|3|west ham,hammers','Liverpool|3','Aston Villa|2|villa','Lille|2|losc','Coventry City|2|coventry','Tampa Bay Rowdies|1|tampa bay,rowdies']},
+ {id:'souness-m',cat:'Dugout',q:'Name a club Graeme Souness managed (player-manager spells count).',
+  a:['Liverpool|4','Rangers|4','Blackburn Rovers|3|blackburn','Newcastle United|3|newcastle,toon','Southampton|2|saints','Galatasaray|2|gala','Benfica|2','Torino|1']}
+);
+PUTTS.push(
+ {d:2,q:'Which club beat Sunderland 1–0 at Selhurst Park to reach the League Cup semi-finals in December 2026?',a:'Crystal Palace',w:['Brentford','Fulham','Bournemouth']},
+ {d:3,q:'Who scored Crystal Palace’s long-range winner against Sunderland in the League Cup quarter-finals in December 2026?',a:'Quinten Timber',w:['Jean-Philippe Mateta','Ismaïla Sarr','Adam Wharton']},
+ {d:2,q:'Which club were Manchester City drawn against in the 2026/27 League Cup semi-finals?',a:'Everton',w:['Liverpool','Crystal Palace','Arsenal']},
+ {d:3,q:'Who scored twice in Liverpool’s 4–2 League Cup quarter-final win over Bournemouth in December 2026?',a:'Víctor Muñoz',w:['Trey Nyoni','James McConnell','Rio Ngumoha']},
+ {d:2,q:'Which French club did Joe Cole join on loan from Liverpool in 2011?',a:'Lille',w:['Lyon','Marseille','Monaco']},
+ {d:3,q:'Graeme Souness famously planted a flag in Fenerbahçe’s pitch as manager of which club?',a:'Galatasaray',w:['Beşiktaş','Trabzonspor','Benfica']}
 );
