@@ -5,11 +5,11 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-18';
+const QUESTIONS_UPDATED='2026-12-19';
 const WHATS_NEW=[
-  'This week’s League Cup quarter-finals are in, with Manchester City, Liverpool, Crystal Palace and Everton through to the semi-finals',
-  'New question on all four League Cup semi-finalists, plus the semi-final draw',
-  'Joe Cole’s career path and Graeme Souness’s managerial clubs are new'
+  'Paul Ince’s career path is new',
+  'New questions on Steve Bruce’s and Kevin Keegan’s managerial clubs',
+  'Fresh putting questions on Keegan’s Newcastle, Ince’s move to Inter and Hull’s 2014 FA Cup final'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1394,4 +1394,21 @@ PUTTS.push(
  {d:3,q:'Who scored twice in Liverpool’s 4–2 League Cup quarter-final win over Bournemouth in December 2026?',a:'Víctor Muñoz',w:['Trey Nyoni','James McConnell','Rio Ngumoha']},
  {d:2,q:'Which French club did Joe Cole join on loan from Liverpool in 2011?',a:'Lille',w:['Lyon','Marseille','Monaco']},
  {d:3,q:'Graeme Souness famously planted a flag in Fenerbahçe’s pitch as manager of which club?',a:'Galatasaray',w:['Beşiktaş','Trabzonspor','Benfica']}
+);
+
+// ---- Refresh 2026-12-19 ----
+BANK.push(
+ {id:'ince',cat:'Career path',q:'Name a club Paul Ince played for at senior level.',
+  a:['Manchester United|4|man utd,man united','West Ham United|3|west ham,hammers','Liverpool|3','Inter Milan|3|inter,internazionale','Middlesbrough|2|boro','Wolverhampton Wanderers|2|wolves','Swindon Town|1|swindon','Macclesfield Town|1|macclesfield']},
+ {id:'bruce-m',cat:'Dugout',q:'Name a club Steve Bruce has managed (up to mid-2025).',
+  a:['Newcastle United|4|newcastle,toon','Sunderland|3','Aston Villa|3|villa','Birmingham City|3|birmingham,blues','Hull City|3|hull','Wigan Athletic|2|wigan','Crystal Palace|2|palace','Sheffield Wednesday|2|sheff wed,wednesday','West Bromwich Albion|2|west brom,wba','Blackpool|2|seasiders','Sheffield United|1|sheff utd,blades','Huddersfield Town|1|huddersfield']},
+ {id:'keegan-m',cat:'Dugout',q:'Name a club or country Kevin Keegan managed.',
+  a:['Newcastle United|4|newcastle,toon','England|3|three lions','Manchester City|3|man city','Fulham|2']}
+);
+PUTTS.push(
+ {d:1,q:'Which club did Kevin Keegan manage when they finished second in 1995/96 after leading the table by 12 points?',a:'Newcastle United',w:['Liverpool','Manchester City','Fulham']},
+ {d:2,q:'Kevin Keegan managed which club to the First Division title in 2001/02?',a:'Manchester City',w:['Fulham','Newcastle United','Bolton Wanderers']},
+ {d:2,q:'Which club did Paul Ince join from West Ham United in 1989?',a:'Manchester United',w:['Liverpool','Arsenal','Tottenham Hotspur']},
+ {d:3,q:'Which Italian club did Paul Ince join from Manchester United in 1995?',a:'Inter Milan',w:['AC Milan','Juventus','Lazio']},
+ {d:3,q:'Steve Bruce managed which club to the 2014 FA Cup final, where they lost to Arsenal after extra time?',a:'Hull City',w:['Wigan Athletic','Sunderland','Birmingham City']}
 );
