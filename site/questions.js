@@ -5,11 +5,11 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-19';
+const QUESTIONS_UPDATED='2026-12-20';
 const WHATS_NEW=[
-  'Paul Ince’s career path is new',
-  'New questions on Steve Bruce’s and Kevin Keegan’s managerial clubs',
-  'Fresh putting questions on Keegan’s Newcastle, Ince’s move to Inter and Hull’s 2014 FA Cup final'
+  'New question on every Premier League runner-up since 1992/93',
+  'Gareth Barry’s career path and Roy Hodgson’s clubs in England are new',
+  'Fresh putting questions on Fulham’s 2010 Europa League final and Hodgson’s Switzerland'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1411,4 +1411,22 @@ PUTTS.push(
  {d:2,q:'Which club did Paul Ince join from West Ham United in 1989?',a:'Manchester United',w:['Liverpool','Arsenal','Tottenham Hotspur']},
  {d:3,q:'Which Italian club did Paul Ince join from Manchester United in 1995?',a:'Inter Milan',w:['AC Milan','Juventus','Lazio']},
  {d:3,q:'Steve Bruce managed which club to the 2014 FA Cup final, where they lost to Arsenal after extra time?',a:'Hull City',w:['Wigan Athletic','Sunderland','Birmingham City']}
+);
+
+// ---- Refresh 2026-12-20 ----
+BANK.push(
+ {id:'pl-runners',cat:'Premier League',q:'Name a club that finished runners-up in the Premier League between 1992/93 and 2024/25.',
+  a:['Arsenal|4|gunners','Manchester United|4|man utd,man united','Liverpool|4','Chelsea|3','Manchester City|3|man city','Newcastle United|2|newcastle,toon','Tottenham Hotspur|2|spurs,tottenham','Aston Villa|1|villa','Blackburn Rovers|1|blackburn']},
+ {id:'barry',cat:'Career path',q:'Name a club Gareth Barry played for (loans count).',
+  a:['Aston Villa|4|villa','Manchester City|3|man city','Everton|3|toffees','West Bromwich Albion|2|west brom,wba']},
+ {id:'hodgson-m',cat:'Dugout',q:'Name an English club, or England, that Roy Hodgson managed (up to mid-2025).',
+  a:['England|4|three lions','Crystal Palace|4|palace','Liverpool|3','Fulham|3','West Bromwich Albion|3|west brom,wba','Watford|2|hornets','Blackburn Rovers|2|blackburn','Bristol City|1']}
+);
+PUTTS.push(
+ {d:1,q:'Which club finished Premier League runners-up three seasons in a row, from 2022/23 to 2024/25?',a:'Arsenal',w:['Liverpool','Manchester City','Newcastle United']},
+ {d:1,q:'Which club did Gareth Barry join from Aston Villa in 2009?',a:'Manchester City',w:['Liverpool','Arsenal','Everton']},
+ {d:2,q:'Which club finished runners-up to Blackburn Rovers in the 1994/95 Premier League?',a:'Manchester United',w:['Newcastle United','Nottingham Forest','Liverpool']},
+ {d:2,q:'Roy Hodgson’s Fulham lost the 2010 Europa League final to which club?',a:'Atlético Madrid',w:['Sevilla','Hamburg','Valencia']},
+ {d:3,q:'Which national team did Roy Hodgson lead to the 1994 World Cup?',a:'Switzerland',w:['Finland','United Arab Emirates','Sweden']},
+ {d:3,q:'Which club finished runners-up in the first Premier League season, 1992/93?',a:'Aston Villa',w:['Norwich City','Blackburn Rovers','Queens Park Rangers']}
 );
