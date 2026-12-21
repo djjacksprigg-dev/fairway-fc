@@ -5,11 +5,11 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-20';
+const QUESTIONS_UPDATED='2026-12-21';
 const WHATS_NEW=[
-  'New question on every Premier League runner-up since 1992/93',
-  'Gareth Barry’s career path and Roy Hodgson’s clubs in England are new',
-  'Fresh putting questions on Fulham’s 2010 Europa League final and Hodgson’s Switzerland'
+  'Ipswich Town’s sacking of Gary O’Neil after the 4–0 defeat at Brighton is in the putting questions',
+  'Scott Parker’s and Steven Gerrard’s playing careers are new career questions',
+  'New question on every Community Shield winner from 2015 to 2025'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1429,4 +1429,23 @@ PUTTS.push(
  {d:2,q:'Roy Hodgson’s Fulham lost the 2010 Europa League final to which club?',a:'Atlético Madrid',w:['Sevilla','Hamburg','Valencia']},
  {d:3,q:'Which national team did Roy Hodgson lead to the 1994 World Cup?',a:'Switzerland',w:['Finland','United Arab Emirates','Sweden']},
  {d:3,q:'Which club finished runners-up in the first Premier League season, 1992/93?',a:'Aston Villa',w:['Norwich City','Blackburn Rovers','Queens Park Rangers']}
+);
+
+// ---- Refresh 2026-12-21 ----
+BANK.push(
+ {id:'parker',cat:'Career path',q:'Name a club Scott Parker played for (loans count).',
+  a:['Chelsea|4','Tottenham Hotspur|3|spurs,tottenham','West Ham United|3|west ham,hammers','Newcastle United|3|newcastle,toon','Charlton Athletic|3|charlton','Fulham|2|cottagers','Norwich City|1|norwich']},
+ {id:'gerrard-p',cat:'Career path',q:'Name a club Steven Gerrard played for at senior level.',
+  a:['Liverpool|4','LA Galaxy|2|galaxy,los angeles galaxy']},
+ {id:'comm-shield',cat:'FA Cup',q:'Name a club that won the FA Community Shield between 2015 and 2025.',
+  a:['Arsenal|4|gunners','Manchester City|4|man city','Liverpool|3','Manchester United|3|man utd,man united','Leicester City|2|leicester,foxes','Crystal Palace|2|palace']}
+);
+PUTTS.push(
+ {d:2,q:'Which club sacked Gary O’Neil as head coach in December 2026, six months after appointing him?',a:'Ipswich Town',w:['Wolves','Bournemouth','Brighton & Hove Albion']},
+ {d:2,q:'Gary O’Neil’s last game as Ipswich head coach was a 4–0 defeat away to which club in December 2026?',a:'Brighton & Hove Albion',w:['Fulham','Brentford','Bournemouth']},
+ {d:3,q:'Who resigned as Ipswich Town manager in 2026, soon after leading them back to the Premier League?',a:'Kieran McKenna',w:['Paul Lambert','Mick McCarthy','Paul Hurst']},
+ {d:1,q:'Which club did Scott Parker join from Charlton Athletic in 2004?',a:'Chelsea',w:['Arsenal','Tottenham Hotspur','Newcastle United']},
+ {d:1,q:'Which American club did Steven Gerrard join after leaving Liverpool in 2015?',a:'LA Galaxy',w:['New York City FC','Inter Miami','Toronto FC']},
+ {d:2,q:'Which club won the 2025 Community Shield, beating Liverpool on penalties?',a:'Crystal Palace',w:['Chelsea','Newcastle United','Tottenham Hotspur']},
+ {d:3,q:'Leicester City won the 2021 Community Shield by beating which club 1–0?',a:'Manchester City',w:['Manchester United','Chelsea','Liverpool']}
 );
