@@ -5,11 +5,11 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-21';
+const QUESTIONS_UPDATED='2026-12-22';
 const WHATS_NEW=[
-  'Ipswich Town’s sacking of Gary O’Neil after the 4–0 defeat at Brighton is in the putting questions',
-  'Scott Parker’s and Steven Gerrard’s playing careers are new career questions',
-  'New question on every Community Shield winner from 2015 to 2025'
+  'Manchester United’s 3–2 defeat at Arsenal, which left them bottom of the Premier League, is in the putting questions',
+  'Dion Dublin’s playing career and Mick McCarthy’s managerial career are new questions',
+  'New question on the 11 countries that hosted matches at Euro 2020'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1448,4 +1448,22 @@ PUTTS.push(
  {d:1,q:'Which American club did Steven Gerrard join after leaving Liverpool in 2015?',a:'LA Galaxy',w:['New York City FC','Inter Miami','Toronto FC']},
  {d:2,q:'Which club won the 2025 Community Shield, beating Liverpool on penalties?',a:'Crystal Palace',w:['Chelsea','Newcastle United','Tottenham Hotspur']},
  {d:3,q:'Leicester City won the 2021 Community Shield by beating which club 1–0?',a:'Manchester City',w:['Manchester United','Chelsea','Liverpool']}
+);
+
+// ---- Refresh 2026-12-22 ----
+BANK.push(
+ {id:'dublin',cat:'Career path',q:'Name a club Dion Dublin played for in league football (loans count).',
+  a:['Coventry City|4|coventry,sky blues','Aston Villa|3|villa','Manchester United|3|man utd,man united','Cambridge United|2|cambridge','Leicester City|2|leicester,foxes','Norwich City|2|norwich,canaries','Celtic|2','Millwall|1']},
+ {id:'mccarthy-m',cat:'Dugout',q:'Name a club or country Mick McCarthy managed between 1992 and 2023.',
+  a:['Republic of Ireland|4|ireland,eire','Wolverhampton Wanderers|3|wolves','Ipswich Town|3|ipswich','Sunderland|3','Millwall|2','Cardiff City|2|cardiff','Blackpool|2|seasiders','APOEL|1|apoel nicosia']},
+ {id:'euro20-hosts',cat:'Euros',q:'Name one of the 11 countries that hosted matches at Euro 2020 (played in 2021).',
+  a:['England|4','Italy|4','Germany|3','Spain|3','Scotland|3','Netherlands|3|holland','Denmark|2','Hungary|2','Russia|2','Romania|1','Azerbaijan|1']}
+);
+PUTTS.push(
+ {d:2,q:'Which club were bottom of the Premier League after losing 3–2 at Arsenal on 20 December 2026?',a:'Manchester United',w:['Ipswich Town','Crystal Palace','Sunderland']},
+ {d:3,q:'Who scored both Manchester United goals in their 3–2 defeat at Arsenal in December 2026?',a:'Bruno Fernandes',w:['Matheus Cunha','Harry Maguire','Diogo Dalot']},
+ {d:1,q:'Which club did Dion Dublin join from Cambridge United in 1992?',a:'Manchester United',w:['Coventry City','Aston Villa','Leeds United']},
+ {d:2,q:'Mick McCarthy managed the Republic of Ireland at which World Cup?',a:'2002',w:['1994','1998','2006']},
+ {d:3,q:'Which club did Mick McCarthy lead to the Championship title in 2008/09?',a:'Wolverhampton Wanderers',w:['Ipswich Town','Sunderland','Reading']},
+ {d:2,q:'Which Azerbaijani city hosted matches at Euro 2020?',a:'Baku',w:['Ganja','Tbilisi','Yerevan']}
 );
