@@ -5,11 +5,11 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-22';
+const QUESTIONS_UPDATED='2026-12-23';
 const WHATS_NEW=[
-  'Manchester United’s 3–2 defeat at Arsenal, which left them bottom of the Premier League, is in the putting questions',
-  'Dion Dublin’s playing career and Mick McCarthy’s managerial career are new questions',
-  'New question on the 11 countries that hosted matches at Euro 2020'
+  'Cody Gakpo’s double against Spurs and Erling Haaland’s brace against Hull are in the putting questions',
+  'Gary Speed’s and Gareth Southgate’s playing careers are new questions',
+  'New question on the many clubs and countries Claudio Ranieri has managed'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1466,4 +1466,21 @@ PUTTS.push(
  {d:2,q:'Mick McCarthy managed the Republic of Ireland at which World Cup?',a:'2002',w:['1994','1998','2006']},
  {d:3,q:'Which club did Mick McCarthy lead to the Championship title in 2008/09?',a:'Wolverhampton Wanderers',w:['Ipswich Town','Sunderland','Reading']},
  {d:2,q:'Which Azerbaijani city hosted matches at Euro 2020?',a:'Baku',w:['Ganja','Tbilisi','Yerevan']}
+);
+
+// ---- Refresh 2026-12-23 ----
+BANK.push(
+ {id:'speed',cat:'Career path',q:'Name a club Gary Speed played for.',
+  a:['Newcastle United|4|newcastle,toon','Leeds United|4|leeds','Everton|3|toffees','Bolton Wanderers|2|bolton','Sheffield United|2|sheff utd,blades']},
+ {id:'southgate-p',cat:'Career path',q:'Name a club Gareth Southgate played for.',
+  a:['Aston Villa|4|villa','Crystal Palace|3|palace','Middlesbrough|3|boro']},
+ {id:'ranieri-m',cat:'Dugout',q:'Name a club or country Claudio Ranieri managed between 1986 and mid-2025.',
+  a:['Chelsea|4','Leicester City|4|leicester,foxes','Roma|3|as roma','Juventus|3|juve','Inter Milan|3|inter,internazionale','Valencia|3','Napoli|2','Fiorentina|2','Monaco|2|as monaco','Fulham|2|cottagers','Watford|2|hornets','Atlético Madrid|2|atletico madrid,atletico','Cagliari|2','Parma|1','Greece|1','Nantes|1|fc nantes','Sampdoria|1','Vigor Lamezia|1|lamezia','Campania Puteolana|1|puteolana']}
+);
+PUTTS.push(
+ {d:2,q:'Who scored twice as Liverpool beat Tottenham 2–1 at Anfield on 19 December 2026?',a:'Cody Gakpo',w:['Hugo Ekitiké','Florian Wirtz','Alexander Isak']},
+ {d:1,q:'Who scored both goals as Manchester City beat Hull City 2–1 on 19 December 2026?',a:'Erling Haaland',w:['Phil Foden','Omar Marmoush','Rayan Cherki']},
+ {d:2,q:'Which club did Gary Speed join from Leeds United in 1996?',a:'Everton',w:['Newcastle United','Bolton Wanderers','Sheffield United']},
+ {d:2,q:'Gareth Southgate captained which club to the First Division title in 1993/94?',a:'Crystal Palace',w:['Middlesbrough','Aston Villa','Nottingham Forest']},
+ {d:3,q:'Which club did Claudio Ranieri manage immediately before joining Chelsea in 2000?',a:'Atlético Madrid',w:['Valencia','Fiorentina','Parma']}
 );
