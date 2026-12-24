@@ -5,11 +5,11 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-23';
+const QUESTIONS_UPDATED='2026-12-24';
 const WHATS_NEW=[
-  'Cody Gakpo’s double against Spurs and Erling Haaland’s brace against Hull are in the putting questions',
-  'Gary Speed’s and Gareth Southgate’s playing careers are new questions',
-  'New question on the many clubs and countries Claudio Ranieri has managed'
+  'Kevin Phillips’s goal-laden career, from Watford to Blackpool and beyond, is a new question',
+  'New question on the clubs Sean Dyche managed up to 2025',
+  'New questions on the FA Cup finals played in Cardiff while Wembley was rebuilt'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1483,4 +1483,22 @@ PUTTS.push(
  {d:2,q:'Which club did Gary Speed join from Leeds United in 1996?',a:'Everton',w:['Newcastle United','Bolton Wanderers','Sheffield United']},
  {d:2,q:'Gareth Southgate captained which club to the First Division title in 1993/94?',a:'Crystal Palace',w:['Middlesbrough','Aston Villa','Nottingham Forest']},
  {d:3,q:'Which club did Claudio Ranieri manage immediately before joining Chelsea in 2000?',a:'Atlético Madrid',w:['Valencia','Fiorentina','Parma']}
+);
+
+// ---- Refresh 2026-12-24 ----
+BANK.push(
+ {id:'phillips',cat:'Career path',q:'Name a club Kevin Phillips played for in the Premier League or Football League (loans count).',
+  a:['Sunderland|4|black cats','Watford|3|hornets','Southampton|3|saints','Blackpool|3|seasiders','Aston Villa|2|villa','West Bromwich Albion|2|west brom,wba','Birmingham City|2|birmingham,blues','Crystal Palace|2|palace','Leicester City|1|leicester,foxes']},
+ {id:'dyche-m',cat:'Dugout',q:'Name a club Sean Dyche managed between 2011 and 2025.',
+  a:['Burnley|4|clarets','Everton|4|toffees','Nottingham Forest|2|forest,nottm forest','Watford|2|hornets']},
+ {id:'fa-cup-cardiff',cat:'FA Cup',q:'Name a club that won an FA Cup final at the Millennium Stadium in Cardiff (2001 to 2006).',
+  a:['Arsenal|4|gunners','Liverpool|3','Manchester United|3|man utd,man united']}
+);
+PUTTS.push(
+ {d:1,q:'Which stadium hosted the FA Cup final from 2001 to 2006 while Wembley was rebuilt?',a:'Millennium Stadium',w:['Old Trafford','Villa Park','Twickenham']},
+ {d:1,q:'Sean Dyche managed which club from 2012 to 2022?',a:'Burnley',w:['Watford','Everton','Stoke City']},
+ {d:2,q:'Kevin Phillips won the 1999/2000 European Golden Shoe while playing for which club?',a:'Sunderland',w:['Watford','Southampton','Aston Villa']},
+ {d:2,q:'Which club did Liverpool beat on penalties in the 2006 FA Cup final, after Steven Gerrard’s late equaliser?',a:'West Ham United',w:['Arsenal','Southampton','Millwall']},
+ {d:3,q:'Who scored twice late on as Liverpool beat Arsenal 2–1 in the 2001 FA Cup final?',a:'Michael Owen',w:['Emile Heskey','Robbie Fowler','Gary McAllister']},
+ {d:3,q:'Who scored Crystal Palace’s extra-time penalty winner against Watford in the 2013 Championship play-off final?',a:'Kevin Phillips',w:['Wilfried Zaha','Glenn Murray','Yannick Bolasie']}
 );
