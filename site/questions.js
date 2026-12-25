@@ -5,11 +5,11 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-24';
+const QUESTIONS_UPDATED='2026-12-25';
 const WHATS_NEW=[
-  'Kevin Phillips’s goal-laden career, from Watford to Blackpool and beyond, is a new question',
-  'New question on the clubs Sean Dyche managed up to 2025',
-  'New questions on the FA Cup finals played in Cardiff while Wembley was rebuilt'
+  'Happy Christmas! Gianluca Vialli’s career, from Cremonese to Chelsea, is a new question',
+  'New question on the clubs Gérard Houllier managed, from Le Touquet to Aston Villa',
+  'New questions on the countries that have hosted the Africa Cup of Nations since 2000'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1501,4 +1501,22 @@ PUTTS.push(
  {d:2,q:'Which club did Liverpool beat on penalties in the 2006 FA Cup final, after Steven Gerrard’s late equaliser?',a:'West Ham United',w:['Arsenal','Southampton','Millwall']},
  {d:3,q:'Who scored twice late on as Liverpool beat Arsenal 2–1 in the 2001 FA Cup final?',a:'Michael Owen',w:['Emile Heskey','Robbie Fowler','Gary McAllister']},
  {d:3,q:'Who scored Crystal Palace’s extra-time penalty winner against Watford in the 2013 Championship play-off final?',a:'Kevin Phillips',w:['Wilfried Zaha','Glenn Murray','Yannick Bolasie']}
+);
+
+// ---- Refresh 2026-12-25 ----
+BANK.push(
+ {id:'vialli',cat:'Career path',q:'Name a club Gianluca Vialli played for.',
+  a:['Chelsea|4','Juventus|4|juve','Sampdoria|3|samp','Cremonese|1']},
+ {id:'houllier-m',cat:'Dugout',q:'Name a club Gérard Houllier managed (national teams do not count).',
+  a:['Liverpool|4','Lyon|3|olympique lyonnais,ol','Aston Villa|3|villa','Paris Saint-Germain|2|psg,paris','Lens|2|rc lens','Le Touquet|1|le touquet ac','Noeux-les-Mines|1|noeux,noeux les mines']},
+ {id:'afcon-host',cat:'AFCON',q:'Name a country that hosted or co-hosted an Africa Cup of Nations played between 2000 and 2024.',
+  a:['Egypt|4','South Africa|3','Ghana|3','Nigeria|3','Ivory Coast|3|cote d ivoire,cote divoire','Cameroon|3','Tunisia|2','Gabon|2','Equatorial Guinea|2','Angola|2','Mali|1']}
+);
+PUTTS.push(
+ {d:1,q:'Which club did Gianluca Vialli join on a free transfer from Juventus in 1996?',a:'Chelsea',w:['Arsenal','Liverpool','Tottenham Hotspur']},
+ {d:2,q:'Gianluca Vialli captained which club to Champions League victory over Ajax in 1996?',a:'Juventus',w:['Sampdoria','AC Milan','Inter Milan']},
+ {d:2,q:'In which season did Gérard Houllier lead Liverpool to the League Cup, FA Cup and UEFA Cup treble?',a:'2000/01',w:['1999/00','2001/02','2002/03']},
+ {d:3,q:'Which club did Gérard Houllier lead to Ligue 1 titles in 2006 and 2007?',a:'Lyon',w:['Lens','Paris Saint-Germain','Lille']},
+ {d:3,q:'Which two countries co-hosted the 2012 Africa Cup of Nations?',a:'Equatorial Guinea and Gabon',w:['Ghana and Nigeria','Mali and Senegal','Cameroon and Gabon']},
+ {d:3,q:'Which country won the 2012 Africa Cup of Nations, beating Ivory Coast on penalties in Libreville?',a:'Zambia',w:['Ghana','Mali','Gabon']}
 );
