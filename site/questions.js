@@ -5,11 +5,11 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-25';
+const QUESTIONS_UPDATED='2026-12-26';
 const WHATS_NEW=[
-  'Happy Christmas! Gianluca Vialli’s career, from Cremonese to Chelsea, is a new question',
-  'New question on the clubs Gérard Houllier managed, from Le Touquet to Aston Villa',
-  'New questions on the countries that have hosted the Africa Cup of Nations since 2000'
+  'Senegal’s win at the 2025 Africa Cup of Nations is now covered by the AFCON winners question',
+  'New question on the clubs Peter Shilton played for, 30 years after his 1,000th league game',
+  'New questions on Walter Smith’s managerial career and the Championship play-off finals from 2000 to 2014'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -37,7 +37,7 @@ const BANK=[
   a:['Wembley|4|wembley stadium','Old Trafford|3','Anfield|3','Villa Park|2','Elland Road|2','St James’ Park|2|st james park,saint james park','Hillsborough|1','City Ground|1']},
  {id:'copa',cat:'Copa América',q:'Name a country that won the Copa América between 1916 and 2024.',
   a:['Argentina|4','Brazil|4','Uruguay|3','Chile|2','Colombia|2','Paraguay|1','Peru|1','Bolivia|1']},
- {id:'afcon',cat:'AFCON',q:'Name a country that won the Africa Cup of Nations between 1957 and 2024.',
+ {id:'afcon',cat:'AFCON',q:'Name a country that won the Africa Cup of Nations, from 1957 to the 2025 edition (played in early 2026).',
   a:['Egypt|4','Cameroon|4','Nigeria|4','Ivory Coast|3|cote d ivoire,cote divoire','Ghana|3','Senegal|3','Algeria|2','Zambia|2','South Africa|2','Tunisia|2','Morocco|1','DR Congo|1|zaire,drc','Congo|1|republic of congo','Ethiopia|1','Sudan|1']},
  {id:'wwc',cat:'Women’s game',q:'Name a country that won the Women’s World Cup between 1991 and 2023.',
   a:['USA|4|united states,america','Spain|3','Germany|3','Japan|2','Norway|1']},
@@ -1519,4 +1519,22 @@ PUTTS.push(
  {d:3,q:'Which club did Gérard Houllier lead to Ligue 1 titles in 2006 and 2007?',a:'Lyon',w:['Lens','Paris Saint-Germain','Lille']},
  {d:3,q:'Which two countries co-hosted the 2012 Africa Cup of Nations?',a:'Equatorial Guinea and Gabon',w:['Ghana and Nigeria','Mali and Senegal','Cameroon and Gabon']},
  {d:3,q:'Which country won the 2012 Africa Cup of Nations, beating Ivory Coast on penalties in Libreville?',a:'Zambia',w:['Ghana','Mali','Gabon']}
+);
+
+// ---- Refresh 2026-12-26 ----
+BANK.push(
+ {id:'shilton',cat:'Career path',q:'Name a club Peter Shilton made a Football League appearance for.',
+  a:['Nottingham Forest|4|forest,nottm forest','Leicester City|3|leicester,foxes','Southampton|3|saints','Derby County|3|derby,rams','Stoke City|2|stoke','Plymouth Argyle|2|plymouth','Leyton Orient|1|orient','Bolton Wanderers|1|bolton']},
+ {id:'walter-smith-m',cat:'Dugout',q:'Name a club or senior national team Walter Smith managed.',
+  a:['Rangers|4|gers','Everton|3|toffees','Scotland|3|scotland b']},
+ {id:'champ-po-00-14',cat:'EFL',q:'Name a club that won the second-tier play-off final (First Division or Championship) between 2000 and 2014.',
+  a:['West Ham United|4|west ham,hammers','Crystal Palace|3|palace','Blackpool|3|seasiders','Swansea City|3|swansea','Queens Park Rangers|3|qpr','Hull City|3|hull','Burnley|3|clarets','Ipswich Town|2|ipswich','Bolton Wanderers|2|bolton','Birmingham City|2|birmingham,blues','Wolverhampton Wanderers|2|wolves','Watford|2|hornets','Derby County|2|derby,rams']}
+);
+PUTTS.push(
+ {d:1,q:'Which club’s fans are famous for singing “You’ll Never Walk Alone” at Anfield?',a:'Liverpool',w:['Everton','Manchester United','Leeds United']},
+ {d:2,q:'Which club did Peter Shilton make his league debut for in 1966?',a:'Leicester City',w:['Stoke City','Nottingham Forest','Derby County']},
+ {d:3,q:'Peter Shilton made his 1,000th Football League appearance in December 1996 for which club?',a:'Leyton Orient',w:['Plymouth Argyle','Bolton Wanderers','Derby County']},
+ {d:2,q:'Which English club did Walter Smith manage between his two spells in charge of Rangers?',a:'Everton',w:['Middlesbrough','Sunderland','Leeds United']},
+ {d:2,q:'Scott Sinclair scored a hat-trick as which club won the 2011 Championship play-off final?',a:'Swansea City',w:['Reading','Cardiff City','Norwich City']},
+ {d:3,q:'Which club won the 2005 Championship play-off final, beating Preston North End 1–0?',a:'West Ham United',w:['Derby County','Ipswich Town','Wolves']}
 );
