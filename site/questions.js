@@ -5,11 +5,11 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-26';
+const QUESTIONS_UPDATED='2026-12-27';
 const WHATS_NEW=[
-  'Senegal’s win at the 2025 Africa Cup of Nations is now covered by the AFCON winners question',
-  'New question on the clubs Peter Shilton played for, 30 years after his 1,000th league game',
-  'New questions on Walter Smith’s managerial career and the Championship play-off finals from 2000 to 2014'
+  'New question on the clubs Ruud Gullit played for, from Haarlem to Chelsea',
+  'New question on the clubs Gullit managed, including his FA Cup-winning spell at Chelsea',
+  'New question on the countries that hosted the Copa América from 2001 to 2024'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1537,4 +1537,22 @@ PUTTS.push(
  {d:2,q:'Which English club did Walter Smith manage between his two spells in charge of Rangers?',a:'Everton',w:['Middlesbrough','Sunderland','Leeds United']},
  {d:2,q:'Scott Sinclair scored a hat-trick as which club won the 2011 Championship play-off final?',a:'Swansea City',w:['Reading','Cardiff City','Norwich City']},
  {d:3,q:'Which club won the 2005 Championship play-off final, beating Preston North End 1–0?',a:'West Ham United',w:['Derby County','Ipswich Town','Wolves']}
+);
+
+// ---- Refresh 2026-12-27 ----
+BANK.push(
+ {id:'gullit',cat:'Career path',q:'Name a club Ruud Gullit played for.',
+  a:['AC Milan|4|milan','Chelsea|4','Feyenoord|3','PSV Eindhoven|3|psv','Sampdoria|2|samp','Haarlem|1|hfc haarlem']},
+ {id:'gullit-m',cat:'Dugout',q:'Name a club Ruud Gullit managed.',
+  a:['Chelsea|4','Newcastle United|4|newcastle,toon','Feyenoord|2','LA Galaxy|2|galaxy,los angeles galaxy','Terek Grozny|1|terek,akhmat grozny']},
+ {id:'copa-hosts',cat:'Copa América',q:'Name a country that hosted a Copa América between 2001 and 2024.',
+  a:['Brazil|4','USA|3|united states,america','Argentina|3','Chile|2','Colombia|2','Peru|2','Venezuela|1']}
+);
+PUTTS.push(
+ {d:1,q:'Which country hosted the 2016 Copa América Centenario?',a:'USA',w:['Brazil','Mexico','Argentina']},
+ {d:2,q:'Who was Chelsea’s player-manager when they won the 1997 FA Cup?',a:'Ruud Gullit',w:['Gianluca Vialli','Glenn Hoddle','Bobby Gould']},
+ {d:2,q:'Who replaced Kenny Dalglish as Newcastle United manager in 1998?',a:'Ruud Gullit',w:['Bobby Robson','Kevin Keegan','Graeme Souness']},
+ {d:2,q:'Which country won the 2011 Copa América in Argentina?',a:'Uruguay',w:['Argentina','Paraguay','Brazil']},
+ {d:3,q:'In which year did Ruud Gullit win the Ballon d’Or?',a:'1987',w:['1986','1988','1989']},
+ {d:3,q:'Which country won the 2001 Copa América on home soil?',a:'Colombia',w:['Mexico','Honduras','Brazil']}
 );
