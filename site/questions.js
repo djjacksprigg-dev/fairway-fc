@@ -5,11 +5,12 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-27';
+const QUESTIONS_UPDATED='2026-12-28';
 const WHATS_NEW=[
-  'New question on the clubs Ruud Gullit played for, from Haarlem to Chelsea',
-  'New question on the clubs Gullit managed, including his FA Cup-winning spell at Chelsea',
-  'New question on the countries that hosted the Copa América from 2001 to 2024'
+  'New question on the clubs Paolo Di Canio played for, from Lazio to West Ham',
+  'New question on the clubs Neil Warnock managed, from Gainsborough Trinity to Aberdeen',
+  'New question on European Cup winners from outside England, Spain, Italy and Germany',
+  'Gary O’Neil’s departure from Ipswich Town is now in the putting questions'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1555,4 +1556,22 @@ PUTTS.push(
  {d:2,q:'Which country won the 2011 Copa América in Argentina?',a:'Uruguay',w:['Argentina','Paraguay','Brazil']},
  {d:3,q:'In which year did Ruud Gullit win the Ballon d’Or?',a:'1987',w:['1986','1988','1989']},
  {d:3,q:'Which country won the 2001 Copa América on home soil?',a:'Colombia',w:['Mexico','Honduras','Brazil']}
+);
+
+// ---- Refresh 2026-12-28 ----
+BANK.push(
+ {id:'dicanio',cat:'Career path',q:'Name a club Paolo Di Canio played for (loans count).',
+  a:['West Ham United|4|west ham,hammers','Lazio|4','Sheffield Wednesday|3|sheff wed,wednesday','Celtic|3','Charlton Athletic|3|charlton','Juventus|2|juve','AC Milan|2|milan','Napoli|2','Ternana|1','Cisco Roma|1|atletico roma']},
+ {id:'warnock-m',cat:'Dugout',q:'Name a club Neil Warnock managed (up to 2024).',
+  a:['Sheffield United|4|sheff utd,blades','Crystal Palace|3|palace','Cardiff City|3|cardiff','Queens Park Rangers|3|qpr','Leeds United|3|leeds','Middlesbrough|2|boro','Huddersfield Town|2|huddersfield','Plymouth Argyle|2|plymouth','Notts County|2','Rotherham United|2|rotherham','Aberdeen|2','Bury|1','Oldham Athletic|1|oldham','Scarborough|1','Torquay United|1|torquay','Burton Albion|1|burton','Gainsborough Trinity|1|gainsborough']},
+ {id:'ucl-outside',cat:'Champions League',q:'Name a club from outside England, Spain, Italy and Germany that won the European Cup or Champions League between 1956 and 2025.',
+  a:['Ajax|4','Porto|3|fc porto','Benfica|3','Celtic|3','Paris Saint-Germain|3|psg,paris','Marseille|2|om,olympique marseille','PSV Eindhoven|2|psv','Feyenoord|2','Steaua Bucharest|1|steaua,fcsb,steaua bucuresti','Red Star Belgrade|1|red star,crvena zvezda']}
+);
+PUTTS.push(
+ {d:1,q:'Which Scottish club became the first British winners of the European Cup in 1967?',a:'Celtic',w:['Rangers','Aberdeen','Hearts']},
+ {d:2,q:'Which club sacked Gary O’Neil in December 2026, after a 4–0 home defeat by Brighton?',a:'Ipswich Town',w:['Bournemouth','West Ham United','Crystal Palace']},
+ {d:2,q:'Paolo Di Canio was banned for 11 matches for pushing referee Paul Alcock in 1998 while playing for which club?',a:'Sheffield Wednesday',w:['West Ham United','Celtic','Charlton Athletic']},
+ {d:2,q:'Which club did Paolo Di Canio manage to the League Two title in 2011/12?',a:'Swindon Town',w:['Sunderland','Bristol Rovers','Oxford United']},
+ {d:2,q:'Which Dutch club won the 1988 European Cup, beating Benfica on penalties?',a:'PSV Eindhoven',w:['Ajax','Feyenoord','AZ Alkmaar']},
+ {d:3,q:'Neil Warnock holds the English record for promotions won as a manager. How many did he win?',a:'8',w:['6','7','10']}
 );
