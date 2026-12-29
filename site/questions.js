@@ -5,12 +5,12 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-28';
+const QUESTIONS_UPDATED='2026-12-29';
 const WHATS_NEW=[
-  'New question on the clubs Paolo Di Canio played for, from Lazio to West Ham',
-  'New question on the clubs Neil Warnock managed, from Gainsborough Trinity to Aberdeen',
-  'New question on European Cup winners from outside England, Spain, Italy and Germany',
-  'Gary O’Neil’s departure from Ipswich Town is now in the putting questions'
+  'New question on the clubs Jordan Henderson has played for, from Sunderland to Brentford',
+  'New questions on Steve McClaren’s managerial career and League Cup winners from outside the top flight',
+  'João Pedro’s hat-trick at Coventry and Marcus Rashford’s first United goal in over two years are in the putting questions',
+  'Corrected a putting question on Gary O’Neil’s last game at Ipswich, which was away at Brighton'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1569,9 +1569,27 @@ BANK.push(
 );
 PUTTS.push(
  {d:1,q:'Which Scottish club became the first British winners of the European Cup in 1967?',a:'Celtic',w:['Rangers','Aberdeen','Hearts']},
- {d:2,q:'Which club sacked Gary O’Neil in December 2026, after a 4–0 home defeat by Brighton?',a:'Ipswich Town',w:['Bournemouth','West Ham United','Crystal Palace']},
+ {d:2,q:'Which club sacked Gary O’Neil in December 2026, after a 4–0 defeat away to Brighton?',a:'Ipswich Town',w:['Bournemouth','West Ham United','Crystal Palace']},
  {d:2,q:'Paolo Di Canio was banned for 11 matches for pushing referee Paul Alcock in 1998 while playing for which club?',a:'Sheffield Wednesday',w:['West Ham United','Celtic','Charlton Athletic']},
  {d:2,q:'Which club did Paolo Di Canio manage to the League Two title in 2011/12?',a:'Swindon Town',w:['Sunderland','Bristol Rovers','Oxford United']},
  {d:2,q:'Which Dutch club won the 1988 European Cup, beating Benfica on penalties?',a:'PSV Eindhoven',w:['Ajax','Feyenoord','AZ Alkmaar']},
  {d:3,q:'Neil Warnock holds the English record for promotions won as a manager. How many did he win?',a:'8',w:['6','7','10']}
+);
+
+// ---- Refresh 2026-12-29 ----
+BANK.push(
+ {id:'henderson',cat:'Career path',q:'Name a club Jordan Henderson has played for (loans count, up to 2025).',
+  a:['Liverpool|4','Sunderland|3|black cats','Ajax|2','Al-Ettifaq|2|al ettifaq,ettifaq','Brentford|2|bees','Coventry City|1|coventry,sky blues']},
+ {id:'mcclaren-m',cat:'Dugout',q:'Name a club or country Steve McClaren has managed (up to 2025).',
+  a:['England|4|three lions','Middlesbrough|4|boro','Twente|3|fc twente','Derby County|3|derby,rams','Newcastle United|3|newcastle,toon','Wolfsburg|2|vfl wolfsburg','Nottingham Forest|2|forest,nottm forest','Queens Park Rangers|2|qpr','Jamaica|2|reggae boyz']},
+ {id:'lg-cup-lower',cat:'League Cup',q:'Name a club that won the League Cup while playing outside the top flight (1961 to 2026).',
+  a:['Aston Villa|3|villa','Sheffield Wednesday|3|sheff wed,wednesday','Queens Park Rangers|2|qpr','Swindon Town|2|swindon','Norwich City|1|norwich,canaries']}
+);
+PUTTS.push(
+ {d:2,q:'Who scored a hat-trick as Chelsea won 3–1 at Coventry City on 27 December 2026?',a:'João Pedro',w:['Cole Palmer','Liam Delap','Pedro Neto']},
+ {d:2,q:'Axel Disasi’s late header earned which club a 1–1 draw with leaders Arsenal on 27 December 2026?',a:'Crystal Palace',w:['Fulham','Brentford','Everton']},
+ {d:2,q:'Marcus Rashford scored his first Manchester United goal in over two years against which club on 27 December 2026?',a:'Nottingham Forest',w:['Coventry City','Hull City','Sunderland']},
+ {d:3,q:'Who scored twice as Brighton won 4–0 at Fulham on Boxing Day 2026?',a:'Jack Hinshelwood',w:['Yasin Ayari','Charalampos Kostoulas','Kaoru Mitoma']},
+ {d:2,q:'Steve McClaren led which club to the 2004 League Cup, its first major trophy?',a:'Middlesbrough',w:['Bolton Wanderers','Charlton Athletic','Blackburn Rovers']},
+ {d:3,q:'Which Second Division club beat Manchester United in the 1991 League Cup final?',a:'Sheffield Wednesday',w:['Oldham Athletic','Notts County','West Ham United']}
 );
