@@ -5,12 +5,11 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-29';
+const QUESTIONS_UPDATED='2026-12-30';
 const WHATS_NEW=[
-  'New question on the clubs Jordan Henderson has played for, from Sunderland to Brentford',
-  'New questions on Steve McClaren’s managerial career and League Cup winners from outside the top flight',
-  'João Pedro’s hat-trick at Coventry and Marcus Rashford’s first United goal in over two years are in the putting questions',
-  'Corrected a putting question on Gary O’Neil’s last game at Ipswich, which was away at Brighton'
+  'New questions on Kanu’s clubs and Glenn Hoddle’s managerial career',
+  'New question on every country to reach a Women’s Euros final',
+  'Leeds United’s 5–0 win at Hull City and Gerónimo Rulli’s clean sheet on his Premier League debut at Everton are in the putting questions'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1592,4 +1591,22 @@ PUTTS.push(
  {d:3,q:'Who scored twice as Brighton won 4–0 at Fulham on Boxing Day 2026?',a:'Jack Hinshelwood',w:['Yasin Ayari','Charalampos Kostoulas','Kaoru Mitoma']},
  {d:2,q:'Steve McClaren led which club to the 2004 League Cup, its first major trophy?',a:'Middlesbrough',w:['Bolton Wanderers','Charlton Athletic','Blackburn Rovers']},
  {d:3,q:'Which Second Division club beat Manchester United in the 1991 League Cup final?',a:'Sheffield Wednesday',w:['Oldham Athletic','Notts County','West Ham United']}
+);
+
+// ---- Refresh 2026-12-30 ----
+BANK.push(
+ {id:'kanu',cat:'Career path',q:'Name a European club Nwankwo Kanu played for.',
+  a:['Arsenal|4|gunners','Portsmouth|3|pompey','Ajax|3','Inter Milan|2|inter,internazionale','West Bromwich Albion|2|west brom,wba']},
+ {id:'hoddle-m',cat:'Dugout',q:'Name a club or country Glenn Hoddle managed (player-manager spells count).',
+  a:['England|4|three lions','Tottenham Hotspur|3|spurs,tottenham','Chelsea|3','Southampton|2|saints','Swindon Town|2|swindon','Wolverhampton Wanderers|2|wolves']},
+ {id:'weuro-finals',cat:'Women’s game',q:'Name a country that reached a Women’s Euros final between 1984 and 2025.',
+  a:['England|4|lionesses','Germany|4|west germany','Spain|3','Norway|3','Sweden|2','Netherlands|2|holland','Italy|2','Denmark|1']}
+);
+PUTTS.push(
+ {d:2,q:'Which club won 5–0 away at Hull City in the Premier League on 29 December 2026?',a:'Leeds United',w:['Aston Villa','Sunderland','Everton']},
+ {d:3,q:'Which substitute scored twice as Leeds United won 5–0 at Hull City on 29 December 2026?',a:'Anton Stach',w:['Brenden Aaronson','Joël Piroe','Wilfried Gnonto']},
+ {d:3,q:'Which goalkeeper kept a clean sheet on his Premier League debut as Manchester City drew 0–0 at Everton on 29 December 2026?',a:'Gerónimo Rulli',w:['Gianluigi Donnarumma','James Trafford','Stefan Ortega']},
+ {d:2,q:'Which club did Kanu join from Inter Milan in 1999?',a:'Arsenal',w:['Chelsea','West Ham United','Liverpool']},
+ {d:2,q:'Glenn Hoddle left which club to become England manager in 1996?',a:'Chelsea',w:['Swindon Town','Tottenham Hotspur','Southampton']},
+ {d:3,q:'Which country beat Italy in the 1993 Women’s Euros final?',a:'Norway',w:['Germany','Sweden','Denmark']}
 );
