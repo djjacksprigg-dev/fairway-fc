@@ -5,11 +5,11 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-30';
+const QUESTIONS_UPDATED='2026-12-31';
 const WHATS_NEW=[
-  'New questions on Kanu’s clubs and Glenn Hoddle’s managerial career',
-  'New question on every country to reach a Women’s Euros final',
-  'Leeds United’s 5–0 win at Hull City and Gerónimo Rulli’s clean sheet on his Premier League debut at Everton are in the putting questions'
+  'Aaron Ramsey’s move into the Bristol City dugout is in the putting questions, along with a new question on his playing career',
+  'Arsenal’s win at Fulham, Chelsea’s 4–0 at Ipswich and Liverpool’s comeback at Villa Park are in the putting questions',
+  'New questions on Roberto Martínez’s managerial career and the top scorers at every Euros from 1996 to 2020'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1609,4 +1609,22 @@ PUTTS.push(
  {d:2,q:'Which club did Kanu join from Inter Milan in 1999?',a:'Arsenal',w:['Chelsea','West Ham United','Liverpool']},
  {d:2,q:'Glenn Hoddle left which club to become England manager in 1996?',a:'Chelsea',w:['Swindon Town','Tottenham Hotspur','Southampton']},
  {d:3,q:'Which country beat Italy in the 1993 Women’s Euros final?',a:'Norway',w:['Germany','Sweden','Denmark']}
+);
+
+// ---- Refresh 2026-12-31 ----
+BANK.push(
+ {id:'ramsey-a',cat:'Career path',q:'Name a club Aaron Ramsey played for (loans count, up to 2025).',
+  a:['Arsenal|4|gunners','Cardiff City|3|cardiff,bluebirds','Juventus|3|juve','Rangers|2','Nice|2|ogc nice','Nottingham Forest|1|forest,nottm forest','Pumas UNAM|1|pumas,unam']},
+ {id:'martinez-m',cat:'Dugout',q:'Name a club or country Roberto Martínez has managed (up to 2025).',
+  a:['Everton|4|toffees','Wigan Athletic|3|wigan','Belgium|3','Portugal|3','Swansea City|2|swansea,swans']},
+ {id:'euro-boot',cat:'Euros',p:1,q:'Name a player who was top or joint-top scorer at a men’s Euros from 1996 to 2020 (played in 2021).',
+  a:['Alan Shearer|4','Cristiano Ronaldo|4|ronaldo,cr7','Antoine Griezmann|3|griezmann','David Villa|2','Fernando Torres|2','Patrick Kluivert|2','Patrik Schick|2','Mario Balotelli|2','Milan Baroš|1','Savo Milošević|1','Mario Mandžukić|1','Mario Gómez|1','Alan Dzagoev|1']}
+);
+PUTTS.push(
+ {d:3,q:'Who scored Arsenal’s winner as they came from behind to win 2–1 at Fulham on 30 December 2026?',a:'Christos Tzolis',w:['Bukayo Saka','Gabriel Martinelli','Viktor Gyökeres']},
+ {d:2,q:'Who scored twice as Chelsea won 4–0 at Ipswich Town on 30 December 2026?',a:'Moisés Caicedo',w:['Cole Palmer','Enzo Fernández','Pedro Neto']},
+ {d:3,q:'Which Sunderland goalkeeper saved a Bruno Fernandes penalty at Old Trafford on 30 December 2026?',a:'Robin Roefs',w:['Anthony Patterson','Simon Moore','Lee Nicholls']},
+ {d:2,q:'Which club came from 2–0 down to win 5–2 at Aston Villa on 30 December 2026?',a:'Liverpool',w:['Arsenal','Chelsea','Manchester City']},
+ {d:2,q:'Which club appointed Aaron Ramsey as head coach in December 2026, hiring him from Oxford United?',a:'Bristol City',w:['Cardiff City','Swansea City','Plymouth Argyle']},
+ {d:2,q:'Aaron Ramsey scored Arsenal’s extra-time winner in the 2014 FA Cup final against which club?',a:'Hull City',w:['Wigan Athletic','Aston Villa','Chelsea']}
 );
