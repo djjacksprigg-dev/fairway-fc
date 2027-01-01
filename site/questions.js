@@ -5,11 +5,11 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2026-12-31';
+const QUESTIONS_UPDATED='2027-01-01';
 const WHATS_NEW=[
-  'Aaron Ramsey’s move into the Bristol City dugout is in the putting questions, along with a new question on his playing career',
-  'Arsenal’s win at Fulham, Chelsea’s 4–0 at Ipswich and Liverpool’s comeback at Villa Park are in the putting questions',
-  'New questions on Roberto Martínez’s managerial career and the top scorers at every Euros from 1996 to 2020'
+  'Happy New Year! Celtic’s win at Dundee United and Rangers’ 3–0 over Dundee are in the putting questions',
+  'New career and dugout questions on Patrice Evra and Louis van Gaal',
+  'A new question on every club that lost a League Cup final from 2000 to 2026'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1627,4 +1627,23 @@ PUTTS.push(
  {d:2,q:'Which club came from 2–0 down to win 5–2 at Aston Villa on 30 December 2026?',a:'Liverpool',w:['Arsenal','Chelsea','Manchester City']},
  {d:2,q:'Which club appointed Aaron Ramsey as head coach in December 2026, hiring him from Oxford United?',a:'Bristol City',w:['Cardiff City','Swansea City','Plymouth Argyle']},
  {d:2,q:'Aaron Ramsey scored Arsenal’s extra-time winner in the 2014 FA Cup final against which club?',a:'Hull City',w:['Wigan Athletic','Aston Villa','Chelsea']}
+);
+
+// ---- Refresh 2027-01-01 ----
+BANK.push(
+ {id:'evra',cat:'Career path',q:'Name a club Patrice Evra played for at senior level.',
+  a:['Manchester United|4|man utd,man united','Juventus|3|juve','Monaco|3|as monaco','Marseille|2|om,olympique marseille','West Ham United|2|west ham,hammers','Nice|1|ogc nice','Monza|1','Marsala|1']},
+ {id:'vangaal-m',cat:'Dugout',q:'Name a club or country Louis van Gaal managed.',
+  a:['Manchester United|4|man utd,man united','Barcelona|4|barca','Ajax|4','Netherlands|3|holland','Bayern Munich|3|bayern,bayern munchen','AZ Alkmaar|2|az']},
+ {id:'lg-cup-losers',cat:'League Cup',q:'Name a club that lost a League Cup final between 2000 and 2026.',
+  a:['Arsenal|4|gunners','Chelsea|4','Tottenham Hotspur|3|spurs,tottenham','Liverpool|3','Manchester United|3|man utd,man united','Newcastle United|3|newcastle,toon','Aston Villa|2|villa','Southampton|2|saints','Sunderland|2','Bradford City|2|bradford','Cardiff City|2|cardiff','Wigan Athletic|2|wigan','Bolton Wanderers|2|bolton','Birmingham City|2|birmingham,blues','Tranmere Rovers|1|tranmere']}
+);
+PUTTS.push(
+ {d:2,q:'Which club won 2–1 away at Dundee United in the Scottish Premiership on 30 December 2026?',a:'Celtic',w:['Rangers','Hearts','Aberdeen']},
+ {d:1,q:'Which club beat Dundee 3–0 at Ibrox on 30 December 2026?',a:'Rangers',w:['Celtic','Hibernian','Kilmarnock']},
+ {d:2,q:'Which club did Patrice Evra join Manchester United from in January 2006?',a:'Monaco',w:['Nice','Marseille','Lyon']},
+ {d:2,q:'Louis van Gaal led which national team to third place at the 2014 World Cup?',a:'Netherlands',w:['Belgium','Germany','Costa Rica']},
+ {d:3,q:'In which year did Louis van Gaal’s Ajax win the Champions League?',a:'1995',w:['1992','1996','1997']},
+ {d:2,q:'Which club beat League Two side Bradford City 5–0 in the 2013 League Cup final?',a:'Swansea City',w:['Aston Villa','Arsenal','Wigan Athletic']},
+ {d:3,q:'Which club beat Tranmere Rovers in the 2000 League Cup final?',a:'Leicester City',w:['Aston Villa','Middlesbrough','Birmingham City']}
 );
