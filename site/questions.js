@@ -5,11 +5,11 @@
 // Fairway questions: answers are "Name|tier|aliases". Tier 1 = rarest (kicks furthest) ... 4 = most obvious.
 //   Give every question a closed answer list: bound it by dates ("between 2000 and 2026") or by "has played for".
 // Putting questions: d 1 = easy (short putt), 2 = medium, 3 = hard; one right answer "a" and three wrong "w".
-const QUESTIONS_UPDATED='2027-01-01';
+const QUESTIONS_UPDATED='2027-01-02';
 const WHATS_NEW=[
-  'Happy New Year! Celtic’s win at Dundee United and Rangers’ 3–0 over Dundee are in the putting questions',
-  'New career and dugout questions on Patrice Evra and Louis van Gaal',
-  'A new question on every club that lost a League Cup final from 2000 to 2026'
+  'Leeds United’s New Year’s Day win over Everton and Middlesbrough’s 7–1 thrashing of Preston are in the putting questions',
+  'A new career question on Dominic Calvert-Lewin',
+  'New dugout questions on Bryan Robson and Jack Charlton'
 ];
 
 // Question bank. Each answer is "Name|tier|aliases". Tier 1 = rarest (longest shot), 4 = most obvious (shortest).
@@ -1646,4 +1646,22 @@ PUTTS.push(
  {d:3,q:'In which year did Louis van Gaal’s Ajax win the Champions League?',a:'1995',w:['1992','1996','1997']},
  {d:2,q:'Which club beat League Two side Bradford City 5–0 in the 2013 League Cup final?',a:'Swansea City',w:['Aston Villa','Arsenal','Wigan Athletic']},
  {d:3,q:'Which club beat Tranmere Rovers in the 2000 League Cup final?',a:'Leicester City',w:['Aston Villa','Middlesbrough','Birmingham City']}
+);
+
+// ---- Refresh 2027-01-02 ----
+BANK.push(
+ {id:'calvert-lewin',cat:'Career path',q:'Name a club Dominic Calvert-Lewin has played for (loans count, up to January 2027).',
+  a:['Everton|4|toffees','Leeds United|3|leeds','Sheffield United|2|sheff utd,blades','Northampton Town|1|northampton,cobblers','Stalybridge Celtic|1|stalybridge']},
+ {id:'bryan-robson-m',cat:'Dugout',q:'Name a club or country Bryan Robson managed (player-manager spells count).',
+  a:['Middlesbrough|4|boro','West Bromwich Albion|3|west brom,wba','Bradford City|2|bradford','Sheffield United|2|sheff utd,blades','Thailand|1']},
+ {id:'jack-charlton-m',cat:'Dugout',q:'Name a club or country Jack Charlton managed.',
+  a:['Republic of Ireland|4|ireland,eire','Middlesbrough|3|boro','Sheffield Wednesday|2|sheff wed,wednesday','Newcastle United|2|newcastle,toon']}
+);
+PUTTS.push(
+ {d:2,q:'Who scored against his former club as Leeds United beat Everton 3–1 on New Year’s Day 2027?',a:'Dominic Calvert-Lewin',w:['Joël Piroe','Lukas Nmecha','Brenden Aaronson']},
+ {d:2,q:'Which club beat Preston North End 7–1 on New Year’s Day 2027 to stay top of the Championship?',a:'Middlesbrough',w:['West Bromwich Albion','Stoke City','Southampton']},
+ {d:3,q:'Which midfielder scored twice in Middlesbrough’s 7–1 win over Preston on New Year’s Day 2027?',a:'Aidan Morris',w:['Hayden Hackney','Riley McGree','Jonny Howson']},
+ {d:2,q:'Which club did Bryan Robson join as player-manager in 1994, leaving Manchester United?',a:'Middlesbrough',w:['West Bromwich Albion','Bradford City','Sheffield United']},
+ {d:3,q:'Which national team did Bryan Robson manage from 2009 to 2011?',a:'Thailand',w:['Vietnam','Malaysia','Singapore']},
+ {d:2,q:'Jack Charlton led which country to the quarter-finals of the 1990 World Cup?',a:'Republic of Ireland',w:['Northern Ireland','Scotland','Wales']}
 );
